@@ -31,11 +31,6 @@
                     aria-controls="game-index-table game-index-grid" autocomplete="off" disabled>
             </div>
         </div>
-        <button id="game-filter-toggle" type="button" class="btn-outline theme-secondary" data-bs-toggle="dialog"
-            data-bs-target="#game-filter-dialog" aria-controls="game-filter-dialog" aria-haspopup="dialog" aria-label="Filtry her" title="Filtry her" disabled>
-            <i class="bi bi-funnel" aria-hidden="true"></i>
-            <span id="game-filter-count" hidden></span>
-        </button>
         <button type="button" class="btn-text md:d-none" data-bs-toggle="collapse" data-bs-target="#index-settings" aria-expanded="false" aria-controls="index-settings" aria-label="Nastavení zobrazení">
             <i class="bi bi-list" aria-hidden="true"></i>
         </button>
@@ -48,6 +43,11 @@
                     </button>
                     <div id="index-tools-mobile-menu" class="menu" aria-labelledby="index-tools-mobile-toggle"></div>
                 </div>
+                <button id="game-filter-toggle" type="button" class="btn-outline theme-secondary" data-bs-toggle="dialog"
+                    data-bs-target="#game-filter-dialog" aria-controls="game-filter-dialog" aria-haspopup="dialog" aria-label="Filtry her" title="Filtry her" disabled>
+                    <i class="bi bi-funnel" aria-hidden="true"></i>
+                    <span id="game-filter-count" hidden></span>
+                </button>
                 <div class="btn-group" role="group" aria-label="Zobrazení her">
                     <button id="game-view-list" type="button" class="theme-secondary btn-outline active" aria-label="Zobrazit seznam" title="Seznam" aria-pressed="true" aria-controls="game-index-table" disabled><i class="bi bi-list-ul" aria-hidden="true"></i></button>
                     <button id="game-view-grid" type="button" class="theme-secondary btn-outline" aria-label="Zobrazit mřížku" title="Mřížka" aria-pressed="false" aria-controls="game-index-grid" disabled><i class="bi bi-grid" aria-hidden="true"></i></button>

@@ -1,0 +1,36 @@
+# Zenith (2025), Grégory Grard a Mathieu Roussel; české vydání REXhry.
+# BGG MCP ověřeno 2026-11-21: https://boardgamegeek.com/boardgame/424219
+# Parametry podle českého PDF: 2 nebo 4 hráči, 10+, 30 minut.
+# Web vydavatele/BGG uvádí 12+ a jinou dobu; přednost mají česká pravidla.
+# Rozsah players neumí vyjádřit mezeru: hra NENÍ pro 3 hráče.
+# Obal: https://www.zatrolene-hry.cz/galerie/17555/main_cz.large.webp?2509239dc324cebcaf9c79c1f99c808c
+# Obrázek převeden do JPEG; práva náleží držitelům práv.
+name: Zenit
+bgg: 424219
+zh: zenit-17555
+players: "2-4"
+playtime: "30"
+age: 10+
+weight: 2.31
+color: "#34304A"
+language: cs
+description: |
+  **Zenit** je karetní přetahovaná o vliv na pěti planetách Sluneční
+  soustavy. Hraje se výhradně ve **dvou**, nebo ve **čtyřech ve dvou
+  týmech**, nikoli ve třech.
+
+  Zahráváním karet agentů získáváte zdroje, rozvíjíte technologie
+  a posouváte vliv na jednotlivých planetách ke své straně. Vyvážení
+  okamžitých účinků a dlouhodobého rozvoje vám pomůže získávat disky
+  vlivu. Vítězství lze dosáhnout třemi způsoby: třemi disky jedné
+  planety, čtyřmi disky různých planet nebo pěti libovolnými disky.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, REXhry)
+    url: https://www.rexhry.cz/storage/instructions/01KVWJF3A64CNR5V39RE5FR5RZ.pdf
+  - type: video
+    title: Představení hry (CZ, Planeta Her)
+    url: https://www.youtube.com/watch?v=IVF08AMAnpI
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.rexhry.cz/produkt/zenit

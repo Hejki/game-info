@@ -269,7 +269,7 @@ test('filters live in an accessible Bootstrap dialog opened from the navbar at a
     const navbar = html.match(/<nav\b[\s\S]*?<\/nav>/)[0]
     const dialog = html.match(/<dialog id="game-filter-dialog"[\s\S]*?<\/dialog>/)[0]
     assert.match(navbar, /id="game-filter-toggle"[^>]*data-bs-toggle="dialog"[^>]*data-bs-target="#game-filter-dialog"[^>]*aria-haspopup="dialog"/)
-    assert.ok(navbar.indexOf('id="game-filter-toggle"') < navbar.indexOf('id="index-settings"'))
+    assert.ok(navbar.indexOf('id="game-filter-toggle"') > navbar.indexOf('id="index-settings"'))
     assert.match(dialog, /aria-labelledby="game-filter-title" aria-describedby="game-filter-description"/)
     for (const id of ['game-filter-players', 'game-filter-duration', 'game-filter-language', 'game-filter-clear']) {
         assert.ok(dialog.includes(`id="${id}"`))
@@ -674,7 +674,7 @@ test('navbar search has a search-icon input group without grid sizing and groupe
     assert.match(navbar, /class="btn-text md:d-none" data-bs-toggle="collapse" data-bs-target="#index-settings" aria-expanded="false" aria-controls="index-settings"/)
     const settings = navbar.slice(navbar.indexOf('<div id="index-settings"'))
     assert.match(settings, /class="collapse index-settings"/)
-    for (const id of ['game-view-list', 'game-view-grid', 'color-mode-toggle', 'color-mode-menu']) {
+    for (const id of ['game-filter-toggle', 'game-view-list', 'game-view-grid', 'color-mode-toggle', 'color-mode-menu']) {
         assert.ok(settings.includes(`id="${id}"`))
         assert.equal((navbar.match(new RegExp(`id="${id}"`, 'g')) || []).length, 1)
     }
