@@ -19,8 +19,88 @@ description: |
   Z oblastí Avalonu současně dobíráte žetony postav, odhalujete je
   a využíváte jejich účinky k hledání a udržení legendárního meče.
 
-  Partie končí vyčerpáním jedné z oblastí. Vyhrát může jen držitel
-  Excaliburu; pokud jej nemá nikdo, prohrají všichni.
+  ## Příprava hry
 
-  Kopie hry je v angličtině.
+  1. Náhodně určete začínajícího hráče a dejte mu **korunu**.
+  2. Najděte žetony **Excalibur** a **Prokletá čepel** (*Cursed Blade*) a položte je před držitele koruny. Ve hře je žeton Excaliburu i maketa stejnojmenného meče. Když pravidla mluví o **meči**, myslí tím vždy žeton, nikoli maketu.
+  3. Všechny ostatní žetony rozložte doprostřed stolu lícem dolů a promíchejte je. Tato zásoba se nazývá **Avalon**.
+  4. Držitel koruny otočí Excalibur a Prokletou čepel lícem dolů a přidá k nim z Avalonu tolik žetonů lícem dolů, aby měl celkem jeden žeton na hráče. Ve dvou nic nepřidává. Tuto sadu promíchá a každému, včetně sebe, rozdá jeden počáteční žeton. Na začátku prvního kola si všichni doberou do čtyř.
+  5. Položte do Avalonu tři makety mečů (Arondight, Galatine a Excalibur) tak, aby rozdělily žetony do tří přibližně stejně velkých **oblastí**.
+
+  ## Cíl hry a vítězství
+
+  Excalibur je hra blafování a lstí. Své žetony v ruce tajte a snažte se ostatní zmást. Na konci hry vyhrává držitel žetonu **Excalibur**: získává korunu a stává se vládcem.
+
+  - Pokud Excalibur nemá nikdo, prohrávají všichni.
+  - Kdo má na konci **Prokletou čepel**, nemůže vyhrát a je největším poraženým.
+  - Pokud má jeden hráč **Excalibur i Prokletou čepel**, všichni ostatní se dělí o hořké vítězství.
+  - Některé schopnosti mohou podmínky vítězství změnit (viz **Panošův meč**).
+
+  ## Průběh kola
+
+  1. **Doberte.** Všichni, kdo mají méně než čtyři žetony, si současně dobírají z Avalonu, dokud nemají v ruce čtyři. Pokud dva hráči chtějí stejný žeton, dostane ho ten, kdo je dřív na řadě: počítá se od držitele koruny po směru hodinových ručiček.
+  2. **Zahrajte.** Každý současně vybere jeden žeton z ruky a schová jej v natažené sevřené pěsti.
+  3. **Odhalte.** Všichni současně otevřou pěsti. Schopnosti **při odhalení** se vyhodnocují už v tomto kroku.
+  4. **Vyhodnoťte.** Počínaje držitelem koruny vyhodnoťte po směru hodinových ručiček účinky zahraných žetonů. Každý vyhodnocený žeton hned vyřaďte lícem nahoru do krabice, aby bylo vidět, které žetony už nejsou ve hře. Jako odkládací plochy můžete použít víko i spodní díl krabice. **Trvalé** žetony zůstávají vyložené.
+  5. **Předejte korunu.** Držitel koruny ji pro příští kolo předá hráči po své levici.
+
+  **Kdy začíná poslední kolo:** Jakmile v Avalonu kdykoli dojde k vyprázdnění **jedné oblasti při 2–5 hráčích** nebo **dvou oblastí při 6–8 hráčích**, právě hrané kolo je poslední. Platí to i tehdy, když se prázdná oblast později znovu zaplní. Kolo dohrajte a poté určete vítěze.
+
+  ## Co znamenají herní pojmy
+
+  Text na žetonech je zkrácený; při rozporu má přednost znění v přehledu pravidel.
+
+  | Pojem | Význam |
+  | --- | --- |
+  | **Avalon** | Zásoba žetonů lícem dolů uprostřed stolu. Tři makety mečů ji dělí na oblasti. Žetony v Avalonu míchejte, jen když to pravidla nebo schopnost výslovně říkají. |
+  | **Meč** (*Sword*) | Jeden ze tří žetonů: Excalibur, Prokletá čepel nebo Panošův meč (*Squire Sword*). |
+  | **Dober** (*Draw*) | Vezmi uvedený počet žetonů z Avalonu, klidně z různých oblastí. Počet žetonů v ruce není omezený. |
+  | **Ukradni** (*Steal*) | Vezmi náhodně uvedený počet žetonů z ruky **jednoho** hráče do své ruky. Své žetony smíš kdykoli promíchat, ale nesmíš je ukazovat. |
+  | **Vrať** (*Return*) | Po dobrání či krádeži vrať uvedený počet žetonů ze své ruky tam, odkud jsi bral. Můžeš vrátit právě získané žetony, ale i libovolné jiné ze své ruky. Žetony vracené do Avalonu smíš dát do libovolných oblastí. |
+  | **Vyřaď** (*Trash*) | Odlož žeton lícem nahoru do krabice. Už není ve hře. |
+  | **Při odhalení** (*On Reveal*) | Účinek vyhodnoť hned po odhalení, před běžnými účinky ostatních žetonů. Pokud se takto vyhodnocuje více schopností „při odhalení“ nebo „trvalých“ schopností, řiďte se pořadím od držitele koruny po směru hodinových ručiček. |
+  | **Trvalý** (*Permanent*) | Po odhalení zůstane žeton před tebou lícem nahoru jako zahraný žeton. Nevyřazuje se při běžném vyhodnocení a není součástí tvé ruky. Jeho schopnost máš, dokud je ve hře. |
+  | **Hoď žetonem** (*Flip*) | Hoď uvedeným žetonem jako mincí. Dopadne-li lícem nahoru, hod je úspěšný; dopadne-li lícem dolů, hod nevyšel. Dál postupuj podle schopnosti. |
+
+  ## Přehled schopností všech žetonů
+
+  **Modrý rámeček** označuje žetony s mužskou postavou v přehledu originálu; tento údaj potřebuje Caelia.
+
+  | Název na žetonu | Počet | Modrý rámeček | Schopnost |
+  | --- | ---: | :---: | --- |
+  | **Arthur** – Artuš | 1 | ano | Každý, kdo má meče, je nabídne lícem dolů. Bez nahlížení jeden ukradni a ostatní vrať. |
+  | **Artisan** – Řemeslník | 5 | ano | Dober 2 žetony nebo ukradni 2 žetony. Poté polož 2 žetony ze své ruky lícem dolů do libovolných oblastí Avalonu. |
+  | **Baroness** – Baronka | 4 | ne | Dober 2 žetony, potom vyřaď 1 žeton ze své ruky. Nesmíš vyřadit meč. |
+  | **Black Knight** – Černý rytíř | 1 | ano | **Při odhalení:** Dvakrát hoď tímto žetonem jako mincí. Pokud alespoň jednou dopadne lícem nahoru, vezmi si do ruky 1 zahraný žeton od libovolného hráče. Tento hráč přijde o jeho schopnost. Můžeš vzít i trvalý žeton. |
+  | **Caelia** | 1 | ne | Ukaž až na dva hráče. Každý z nich musí vyřadit všechny žetony s mužskou postavou, které má v ruce (viz modrý rámeček). |
+  | **Cursed Blade** – Prokletá čepel | 1 | ne | Tento meč nelze zahrát ani vyřadit, ale může měnit držitele. Pokud ho máš na konci hry, nemůžeš vyhrát a jsi největším poraženým. |
+  | **Excalibur** | 1 | ne | Tento meč nelze zahrát ani vyřadit, ale může měnit držitele. Pokud ho máš na konci hry, vyhráváš (viz výjimky v části o vítězství). |
+  | **Fisher King** – Rybářský král | 1 | ano | **Trvalý:** Tímto žetonem smíš kdykoli hodit. Padne-li lícem nahoru, účinky s pokynem „ukradni“ ti po zbytek tohoto kola nevezmou žádný žeton. Padne-li lícem dolů, vyřaď Rybářského krále bez účinku. |
+  | **Galahad** | 1 | ano | **Při odhalení:** Sevři v pěsti 1 žeton ze své ruky. V tomto kole je chráněn před všemi účinky. |
+  | **Gawain** | 1 | ano | Vyber hráče. Pokud má meč, musí ti jeden ze svých mečů dát; sám rozhodne který. |
+  | **Green Knight** – Zelený rytíř | 1 | ano | Každý, kdo má meče, ti je musí všechny dát. |
+  | **Guinevere** – Guinevera | 1 | ne | Každý, kdo má meče, je nabídne lícem dolů. Bez nahlížení polož až 2 z nich do jedné oblasti Avalonu a tuto oblast promíchej. |
+  | **Lady of the Lake** – Jezerní paní | 1 | ne | Ukaž doleva nebo doprava. Všichni si současně předají všechny žetony z ruky v určeném směru. |
+  | **Lancelot** | 1 | ano | **Při odhalení:** Všichni musí hodit svými zahranými žetony jako mincí. Kdo hodí žeton lícem dolů, vyřadí ho a přijde o jeho schopnost. Hoďte také všemi trvalými žetony ve hře. |
+  | **Merchant** – Kupec | 7 | ano | Dober 2 žetony nebo ukradni 2 žetony. Potom vrať 1 žeton. |
+  | **Merlin** | 1 | ano | Každý, kdo má meče, ti je musí všechny dát. Poté si od tebe každý, kdo ti dal alespoň jeden meč, musí v pořadí od držitele koruny po směru hodinových ručiček ukrást 1 žeton z ruky. |
+  | **Mordred** | 1 | ano | Podívej se na žetony v ruce vybraného hráče. Můžeš si s ním vyměnit celou ruku. |
+  | **Morgana** | 1 | ne | Dober 2 žetony. Jeden z těchto dvou smíš hned odhalit a vyhodnotit; vyřaď ho podle běžných pravidel. |
+  | **Peasant** – Selka | 8 | ne | Dober 1 žeton nebo ukradni 1 žeton. Potom vrať 1 žeton. |
+  | **Percival** | 1 | ano | Otoč 4 žetony v Avalonu lícem nahoru, aby je všichni viděli. Jeden si vezmi a zbylé 3 otoč zpět lícem dolů. |
+  | **Priest** – Kněz | 5 | ano | Dober 2 žetony. Pokud je mezi nimi meč, musíš zvolat „Hurá!“ Jinak nevolej. |
+  | **Robyn of Roxley** – Robyn z Roxley | 1 | ne | Ukradni 1 žeton. Krádež musíš opakovat, dokud nemáš v ruce 7 žetonů, pokud je stále co ukrást. Při každé krádeži smíš zvolit jiného hráče. |
+  | **Spirit** – Duch | 5 | ne | Ukaž doleva nebo doprava. Všichni položí své žetony z ruky lícem dolů. Potom každý současně ukradne 1 žeton hráči v určeném směru, pokud je od něj co ukrást. |
+  | **Spy** – Špionka | 3 | ne | Podívej se na žetony v ruce vybraného hráče, jeden ukaž všem a pak mu celou ruku vrať. |
+  | **Squire Sword** – Panošův meč | 1 | ne | Tento meč nelze zahrát ani vyřadit, ale může měnit držitele. Pokud ho máš na konci hry a hráč po tvé levici vyhraje, vyhráváš také. Tato schopnost neplatí ve hře dvou ani tří hráčů. |
+  | **Thief** – Zloděj | 6 | ano | Ukradni 1 žeton. Poté ukradni 1 žeton **jinému** hráči, pokud je to možné. |
+  | **Uther** | 1 | ano | Ukaž doleva nebo doprava. Každý, kdo má meče, je musí všechny předat hráči v určeném směru. |
+
+  ## Tipy pro první partii
+
+  - **Mluvení patří ke hře.** Klidně se navzájem obviňujte, že někdo skrývá Excalibur. Blafování je součást zábavy.
+  - **Zbav se Prokleté čepele.** Když schopnost dovoluje žeton ukrást a pak jiný vrátit, můžeš místo ukradeného žetonu podstrčit Prokletou čepel ze své ruky.
+  - **Hlídej ubývající oblasti.** Pokud se blíží poslední kolo, vybírej žetony, které ti pomohou získat Excalibur. Pokud už ho máš, zvaž vyprázdnění oblasti, abys konec hry uspíšil.
+  - **Při sporu o načasování** rozhoduje pořadí od držitele koruny po směru hodinových ručiček.
+
 language: en

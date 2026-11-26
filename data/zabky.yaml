@@ -14,4 +14,23 @@ description: |
 
   Teprve na konci odhalíte svou barvu. Vyhrává hráč,
   jehož odkrytých žabek zůstalo na plánu nejvíce.
+
+  ## Příprava hry
+
+  Každý si vylosuje tajnou barvu a dobere tři čtvercové dílky. Začíná hráč v nejsvětlejším oblečení.
+
+  ## Průběh tahu
+
+  - **Žabka:** Položte ji na volné pole nebo na zakrytý dílek. Otočte všechny sousední dílky, na něž ukazují její šipky. Dvojici položenou na sobě obraťte jako celek. Otočené žabky už další efekt nespustí.
+  - **Had:** Zahrajte ho na odkrytou žabku. Hada i tuto žabku odstraňte; pokud pod žabkou ležel další dílek, zůstává.
+
+  Po zahrání si doberte do tří dílků, dokud je z čeho brát.
+
+  ## Konec hry
+
+  Hra končí po zahrání všech dílků nebo ve chvíli, kdy je na plánu **16 odkrytých žabek**. Odhalte tajné barvy. Vyhrává ten, jehož barva je na plánu vidět nejčastěji.
+links:
+  - type: rules
+    title: Česká pravidla HUB games (PDF, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/zabky-11081/k-stazeni/oficialni-cz-pravidla-hub-games-11690/
 language: cs

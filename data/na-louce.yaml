@@ -24,10 +24,46 @@ description: |
   a další viditelné symboly; překrytím starších karet však část těchto
   možností ztratíte. Cílem je vytvořit co nejhodnotnější propojenou
   sbírku a splnit společné cíle. Hra obsahuje také sólový režim.
+
+  ## Příprava hry
+
+  Připravte hlavní desku s nabídkou karet a použijte stranu desky táboráku
+  označenou pro váš počet hráčů. Podle tabulky náhodně vyberte žetony cílů
+  a žetony blokování zakryjte příslušný počet výřezů u táboráku.
+
+  | Počet hráčů | Žetony stezek na hráče | Žetony cílů u táboráku | Žetony blokování | Počet kol |
+  | --- | --- | :---: | :---: | :---: |
+  | 1 (sólo) | 1, 2, 3, 4, ? | 3 | 2 | 6 |
+  | 2 | 1, 2, 3, 4, ? | 5 | 2 | 6 |
+  | 3 | 1, 2, 3, 4, ? | 8 | 1 | 6 |
+  | 4 | 1, 2, 3, 4 | 11 | 0 | 8 |
+
+  Každý hráč navíc začíná se **3 bonusovými žetony** své barvy,
+  **1 žetonem cesty**, **1 oboustrannou startovní kartou prostředí**
+  a **5 kartami v ruce**.
+
+  **Sólo:** Pro automatického soupeře připravte také 1 žeton sólové hry,
+  3 značky zbývajících barev a všech 15 žetonů stezek těchto barev.
+
+  ## Průběh kola
+
+  V tahu vložte jeden žeton stezky do volného výřezu:
+
+  - **Hlavní deska:** Po směru šipky odpočítejte uvedený počet polí, vezměte příslušnou kartu a doplňte nabídku. Pak smíte vyložit jednu kartu z ruky, pokud splníte její podmínky viditelnými symboly.
+  - **Táborák:** Proveďte spodní speciální akci žetonu a případně splňte společný cíl vyloženými symboly.
+
+  Jakmile všichni využijí stezky, vezměte si je zpět a předejte začínajícího hráče. Počet kol najdete v tabulce přípravy.
+
+  ## Konec hry a bodování
+
+  Sečtěte body z viditelných vyložených karet a žetonů splněných cílů u táboráku. Karty v ruce ani nepoužité bonusové žetony nebodují. Vyhrává nejvyšší součet; při shodě rozhodne počet vyložených karet objevů.
 links:
   - type: rules
-    title: Česká pravidla (Zatrolené hry, stažení vyžaduje přihlášení)
+    title: Česká pravidla (PDF, Zatrolené hry)
     url: https://www.zatrolene-hry.cz/spolecenska-hra/na-louce-11216/k-stazeni/pravidla-cz-13219/
+  - type: rules
+    title: Oficiální anglická pravidla (PDF, Rebel; tabulka přípravy na str. 5)
+    url: https://files.rebel.pl/files/instrukcje/Meadow_EN_rulebook.pdf
   - type: video
     title: Trailer s českými titulky (Asmodee)
     url: https://www.youtube.com/watch?v=5fvo8Uhe0XU

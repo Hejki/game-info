@@ -14,10 +14,44 @@ links:
     title: Videonávod (EN, Chip Theory Games)
     url: https://www.youtube.com/watch?v=qrcgK059P10
 description: |
-  Be the first to 200 points, or have the most points after 3 bouts.
+  Ve hře **Fight 5** rozdělujete pět karet mezi pět střetů najednou.
+  Silná karta vám může přinést celý balík výher, ale jen pokud soupeř
+  nezahraje ještě silnější nebo hvězdu.
 
-  ### Scoring
-  * 5 pts for each card 10+
-  * 10 pts for each ★
-  * 15 pts to the player with the most cards (if tie all those players score 15 pts)
+  ## Příprava souboje
+
+  Každý si zamíchá vlastní balíček 25 karet. Ze společného balíčku
+  vytvořte hromádky po **pěti kartách lícem dolů**:
+
+  [<img src="images/fight-5-rozlozeni.svg" class="img-fluid" alt="Rozložení pro 2 až 5 hráčů: očíslované barevné karty jsou balíčky hráčů, zlaté hromádky patří všem a modré sdílejí sousedé.">](images/fight-5-rozlozeni.svg)
+
+  ## Průběh kola
+
+  1. Doberte si pět karet z vlastního balíčku. Otočte horní kartu každé
+     společné hromádky, pokud tam už neleží odkrytá karta z minulého kola.
+  2. Současně položte po jedné kartě lícem dolů ke každé ze svých pěti
+     hromádek. Pokud tam zůstaly vaše starší karty, položte novou na ně.
+     Pak všechny právě zahrané karty odhalte.
+  3. Vyhodnoťte každý střet. Vyhrává nejvyšší nově zahraná karta, pokud
+     **dosahuje alespoň hodnoty společné karty**. Hvězda na společné
+     hromádce má hodnotu 0; jediná zahraná hvězda porazí všechny běžné karty.
+
+  Vítěz si vezme společnou odkrytou kartu i všechny zahrané karty u ní,
+  včetně těch z minulých kol. Pokud nikdo nedosáhne potřebné hodnoty
+  nebo je nejlepší zahraná karta ve shodě (včetně dvou a více hvězd),
+  všechny karty zůstávají na místě do příštího kola. Staré karty zvětšují
+  výhru, ale nerozhodují o vítězi dalšího střetu.
+
+  ## Bodování a konec hry
+
+  Po **pěti kolech** souboj končí. V získaných kartách se počítá:
+
+  - **5 bodů** za každou kartu s hodnotou 10 nebo vyšší.
+  - **10 bodů** za každou hvězdu (★).
+  - **15 bodů** za největší počet získaných karet bez ohledu na hodnotu.
+    Při shodě dostanou bonus všichni s nejvyšším počtem.
+
+  Zapište body. Pokud ještě nikdo nedosáhl **200 bodů** a neskončil třetí
+  souboj, vraťte všechny karty do příslušných balíčků a připravte nový
+  souboj. Jinak vyhrává nejvyšší celkové skóre; při shodě je vítězství společné.
 language: en

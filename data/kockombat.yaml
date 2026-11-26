@@ -24,4 +24,18 @@ description: |
 
   Na konci psi zaženou ohrožené kočky a zbývající klany si rozdělí
   body za sousedící kořist. Vyhrává nejúspěšnější lovec.
+
+  ## Příprava hry
+
+  Smíchejte destičky dvou zvolených klanů se všemi psy a kořistí. Rozložte je zakrytě do mřížky **5 × 5** a otočte prostřední dílek. První partii doporučují pravidla hrát bez schopností klanů.
+
+  ## Průběh tahu
+
+  Odkryjte jednu zakrytou destičku a prohoďte ji s jinou v dosahu. Kořist dosáhne na sousední pole i šikmo, kočka na jedno či dvě pole ve stejné řadě nebo sloupci a pes kamkoli v téže řadě nebo sloupci. Druhá destička zůstane otočená stejně jako před výměnou.
+
+  [<img src="images/kockombat-pohyb.svg" class="img-fluid" alt="Dosah výměny: kořist na všechna sousední pole, kočka jedno či dvě pole rovně, pes kamkoli ve stejném řádku nebo sloupci.">](images/kockombat-pohyb.svg)
+
+  ## Konec hry a bodování
+
+  Po otočení a přesunu poslední destičky nejdřív vyhodnoťte psy: otočí kočky ve směru svých šipek lícem dolů. Potom u každé kořisti sečtěte sílu vodorovně a svisle sousedících odkrytých koček každého klanu. Kořist získá silnější klan, při shodě nikdo. Vyhrává vyšší součet bodů za úlovky.
 language: cs

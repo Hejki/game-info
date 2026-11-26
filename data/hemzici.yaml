@@ -20,6 +20,28 @@ description: |
   Tajemné hemžíky získáte za splnění různých prostorových podmínek.
   Po dvanácti kolech vítězí zahrada s největším počtem přilákaných tvorů;
   jejich proměnlivá nabídka pokaždé vybízí k jinému uspořádání dílků.
+
+  ## Příprava hry
+
+  Každému dejte jeden počáteční dílek a nepoužité počáteční dílky vraťte do krabice. Připravte po jedné kartě listíka, loužíka a houbíka; určují podmínky jejich příchodu.
+
+  Promíchejte dílky zahrady ve váčku a vraťte do krabice následující počet dílků:
+
+  - **2 hráči:** 24 dílků
+  - **3 hráči:** 12 dílků
+  - **4 hráči:** žádný dílek
+
+  Teprve potom vytáhněte z váčku tři dílky a vyložte je jako počáteční trh.
+
+  ## Průběh tahu
+
+  1. Vezměte jeden dílek z trhu a přiložte ho celou stranou k jednomu dílku své zahrady. Můžete ho otočit nebo převrátit, ale po umístění už s ním nehýbejte.
+  2. Nová oblast alespoň tří polí stejné barvy přiláká včelu do sebe i do každé jiné již opylené oblasti téže barvy. Pouhé zvětšení opylené oblasti novou včelu nepřidá.
+  3. Dílku, jehož všechna terénní pole jsou opylená, přidejte kolibříka. Tři dílky s kolibříky v řadě nebo sloupci přilákají dalšího doprostřed. Ostatní hemžíky přidejte podle jejich karet. Doplňte trh.
+
+  ## Konec hry a bodování
+
+  Po 12 tazích na hráče přidejte po dvou figurkách každému hráči, který má některého druhu nejvíc, včetně děleného prvenství. Vyhrává největší celkový počet figurek. Shodu rozhodnou nejdřív kolibříci, pak včely.
 links:
   - type: rules
     title: Česká pravidla (PDF, Old Dawg)

@@ -14,4 +14,21 @@ description: |
 
   Vybíráte akce z pohyblivé nabídky a přidělujete jim kostky.
   Cílem je splnit úkol kapitoly dříve, než vás stín připraví o čas.
+
+  ## Příprava
+
+  Při první hře otevřete prolog **Volání divočiny**. Kniha vás sama provede přípravou i prvními akcemi. Další dějiště vždy připravujte podle pokynů na jeho stránce.
+
+  ## Průběh kola
+
+  1. **Fáze Lumy:** Vezměte si zpět kostky. Vybírejte akce z řeky karet a házejte kostkami: poloha karty určuje, jaký výsledek se počítá jako úspěch. Pokud po hodu máte alespoň jeden úspěch, můžete ho doplnit krystaly z právě použité karty. Po změně řeky posuňte karty k začátku, aby mezi nimi nebyly mezery.
+  2. **Fáze stínu:** Aktivujte tvory, vyhodnoťte jejich následky a posuňte ukazatel stínu. Při omráčení tvor nevezme duševní sílu, ale jeho efekt po aktivaci se přesto provede.
+
+  ## Konec dějiště
+
+  Při splnění místního cíle čtěte část **Zvítězila Luma**. Dosáhne-li ukazatel stínu středu stupnice, čtěte **Zvítězil stín**. Ani druhý výsledek nutně neukončuje výpravu; následujte knihu.
+links:
+  - type: rules
+    title: Česká příručka pravidel (PDF, TLAMA games)
+    url: https://www.tlamagames.com/user/documents/upload/pravidla/dejiste-cz-web.pdf
 language: cs

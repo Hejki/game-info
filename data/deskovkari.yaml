@@ -30,4 +30,19 @@ description: |
 
   Hra nabízí také pokročilou variantu, kdy svých osm karet postav vyberete různými způsoby z 16 možných.
   Každá partie je tak novým zážitkem.
+
+  ## Příprava hry
+
+  Rozdejte police a sady postav. Připravte sáček s kostkami, zásilky a po jedné kartě odměny od každého druhu: pomocníka, soutěž a bodování na konci hry.
+
+  ## Průběh kola
+
+  1. Do každé zásilky náhodně vytáhněte **tři kostky**. Jejich hodnoty neměňte.
+  2. Tajně zvolte kartu postavy a společně je odhalte. Zásilky vybírejte od nejnižšího čísla postavy, při shodě rozhoduje písmeno. Schopnost postavy je jednorázová a můžete si ji schovat na později.
+  3. Kostky ukládejte zdola nahoru. V každém sloupci musí mít stejnou barvu a jejich hodnoty musí růst. Neumístěnou šestku můžete přetočit na jinou hodnotu. Kostky, které do police ani na vhodnou kartu neuložíte, dejte na poličku hanby.
+  4. Před dalším kolem vraťte zbylé kostky do sáčku a zásilky doprostřed.
+
+  ## Konec hry a bodování
+
+  Po **sedmi kolech** získáte 6, 3 nebo 1 bod za sloupec s přesně pěti, čtyřmi nebo třemi kostkami. Přičtěte hodnotu horní kostky každého sloupce a body z odměn, odečtěte dva body za každou kostku na poličce hanby. Vyhrává nejvyšší skóre; při shodě rozhoduje nižší číslo nepoužité postavy.
 language: cs

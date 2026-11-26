@@ -17,5 +17,19 @@ description: |
   **Železný hvozd** je taktická **asymetrická desková** hra pro 1–2 hráče, ve které se proti sobě postaví
   **dvě zcela odlišné frakce: Strážci lesa**, snažící se chránit rovnováhu a prastaré totemy,
   a **Železné bratrstvo** usilující o technologickou dominanci a přeměnu lesa ve svůj průmyslový svět.
-  Každá strana má jiný herní styl, odlišné podmínky vítězství a strategické možnosti řízení vlastních jednotek a zdrojů. 
+  Každá strana má jiný herní styl, odlišné podmínky vítězství a strategické možnosti řízení vlastních jednotek a zdrojů.
+
+  ## Příprava hry
+
+  Rozdělte si Strážce hvozdu a Železné bratrstvo. Každý připraví vlastní jednotky, karty a zdroje podle své frakce.
+
+  ## Průběh kola
+
+  1. **Příprava:** Získejte krystaly, doberte karty a odeberte označovací kostičky z přetrvávajících efektů. Pokud záleží na pořadí, první jsou Strážci.
+  2. **Akce:** Střídejte se v zahrání tří karet za každou frakci. Základní karty se vracejí, speciální se po použití zpravidla odhazují.
+  3. **Konec kola:** Ukliďte karty, vyhodnoťte slábnutí totemů a verbujte bojovníky.
+
+  ## Vítězství
+
+  Železné bratrstvo vyhraje postavením **tří kováren v okrajových horských oblastech**. Strážci vyhrají, jakmile objeví a dopraví **tři totemy do okrajových lesních oblastí**. Rozhoduje, kdo svůj cíl splní první.
 language: cs

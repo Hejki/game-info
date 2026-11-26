@@ -20,6 +20,20 @@ description: |
   které kostky a jak zasáhne soupeře. Musíte odhadovat jejich úmysly
   a správně načasovat vlastní schopnosti. Nejvyšší celkový bodový zisk
   vám na konci přinese titul krále karnevalu.
+
+  ## Příprava hry
+
+  Každý dostane stejnou sadu sedmi různých hříchů. Připravte bodovací list, šest černých kostek, jednu bílou a určete držitele karty ďábla.
+
+  ## Průběh kola
+
+  1. Držitel karty ďábla hodí všemi kostkami. Po hodu s nimi nehýbejte. Každý tajně vybere jeden dosud nepoužitý hřích.
+  2. Od hráče s ďáblem postupně odhalujte karty a vyhodnocujte jejich efekty. Získané černé kostky pokládejte na zahranou kartu beze změny hodnoty.
+  3. Zapište součet získaných kostek a případné body z efektu. Každý s nejnižším součtem si přidá hodnotu bílé kostky. Pokud nebyla zahrána Pýcha, ďábla pro další kolo dostane hráč s nejnižším skóre po tomto přídavku; při shodě rozhoduje pozdější odhalení.
+
+  ## Konec hry
+
+  Po sedmi kolech vyhrává nejvyšší celkový součet. Při shodě rozhoduje nejlepší výsledek v jednom kole; pokud ani ten nerozhodne, vítězství je společné.
 links:
   - type: rules
     title: Česká pravidla (PDF, Old Dawg)

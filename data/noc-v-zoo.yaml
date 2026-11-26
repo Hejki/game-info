@@ -20,6 +20,22 @@ description: |
   Musíte proto promýšlet pořadí přesunů a uspořádání krajiny, aby se
   zvířata vzájemně neblokovala a stihla se bezpečně vrátit.
   Po třech kolech vítězí hráč s nejvíce body; hra obsahuje také sólový režim.
+
+  ## Příprava hry
+
+  Připravte společný trh dílků a odkladiště. Každý si vezme vlastní desku a připraví zvířata podle jejich karet.
+
+  ## Průběh kola
+
+  V každém ze tří kol proběhne pět výběrů:
+
+  1. V pořadí si každý vezme jeden akční dílek. Přebytečný dílek odložte na první volné místo zleva.
+  2. Dílkem můžete zaplnit volné pole své plochy a využít jeho akci i dostupnou akci pole, uložit ho do skladiště nebo ho odhodit kvůli zvláštnímu pohybu.
+  3. Obnovte trh a předejte žeton prvního hráče. Po každém pátém výběru se smí pohnout objevená zvířata stojící na nejčastějším terénu v odkladišti; při shodě rozhoduje první výskyt zleva.
+
+  ## Konec hry a bodování
+
+  Přičtěte body za zvířata navrácená do zoo, jeden bod za každé zbývající objevené zvíře a odměnu za různé druhy potravy na vyložených dílcích. Vyhrává nejvyšší součet, při shodě více zvířat v zoo.
 links:
   - type: rules
     title: Česká pravidla (PDF, Albi)

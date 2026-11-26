@@ -14,11 +14,26 @@ links:
     title: Videonávod (EN, Bitewing Games)
     url: https://www.youtube.com/watch?v=5uXnEVpJQtI
 description: |
-  Fill the botanical gardens with fragrant flowers, lush foliage, and soothing waters as you erect your gazebos among
-  the tranquil features and atop prized patios.
+  **Gazebo** je hra o budování botanické zahrady plné voňavých květin,
+  bujné zeleně a uklidňujících vodních ploch. Mezi jejími zákoutími
+  a na cenných terasách stavíte své altány.
 
-  In **Gazebo**, players take turns placing dominos on the shared garden map to establish nooks — that is,
-  two or more contiguous terrain spaces of the same type: flower, foliage, or water. When a player creates a nook,
-  they place one of their gazebos on top of it, and by connecting their nook to a patio, they can claim the patio and place
-  a gazebo on it.
+  Střídáte se v pokládání dominových dílků na společnou mapu zahrady
+  a vytváříte zákoutí ze dvou či více sousedících polí stejného druhu:
+  květin, zeleně nebo vody. Nové zákoutí označíte svým altánem.
+  Pokud ho propojíte s terasou, můžete ji získat a umístit altán i na ni.
+
+  *Český přehled vychází z anglických zdrojů k vydání Bitewing Games.*
+
+  ## Příprava hry
+
+  Rozložte základní mapu a vezměte si altány své barvy. Oddělte jednobarevná a dvoubarevná domina; jednobarevná tvoří osobní rezervu, dvoubarevná počáteční ruku a společnou zásobu.
+
+  ## Průběh tahu
+
+  Přiložte jedno domino k vyloženému terénu. Alespoň dvě sousední pole stejného druhu vytvoří zákoutí označené altánem. Při pěti polích přidejte druhý altán; takové zákoutí už nelze pohltit. Připojením zákoutí k terase o ni začnete soupeřit. Rozhoduje počet altánů v přilehlých zákoutích, nikoli altán na samotné terase.
+
+  ## Konec hry
+
+  Vyhrává první hráč, který umístí všechny své altány. Pokud už nikdo nemůže přiložit, rozhodne počet altánů na plánu.
 language: en

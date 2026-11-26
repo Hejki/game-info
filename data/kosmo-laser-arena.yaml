@@ -8,14 +8,63 @@ playtime: "5-15"
 weight: 1.12
 color: "#402E47"
 links:
+  - type: rules
+    title: Česká pravidla (PDF, Dino)
+    url: https://www.mojedino.cz/cdn/shop/files/631526_Kosmo-laser-arena-Navod-CS.pdf?v=5243972899964330495
   - type: other
-    title: Český popis hry a požadavku na aplikaci
-    url: https://www.tlamagames.com/deskove-hry/kosmo-laser-arena/
+    title: "Light Speed: Arena – App Store (iPhone a iPad)"
+    url: https://apps.apple.com/cz/app/light-speed-arena/id6475763980
+  - type: other
+    title: "Light Speed: Arena – Google Play (Android)"
+    url: https://play.google.com/store/apps/details?id=com.Tablescope.LightSpeedArena
 description: |
   **Kosmo Laser Aréna** je vesmírná bitva probíhající v reálném čase.
   Během krátkého odpočtu všichni současně rozmísťujete a natáčíte
   své lodě tak, aby jejich lasery mířily na soupeře a chránily vlastní flotilu.
 
-  **Ke hře potřebujete mobilní aplikaci:** po rozmístění vyfotíte arénu
-  a aplikace vyhodnotí průběh střelby i výsledné skóre.
+  **Ke hře potřebujete bezplatnou aplikaci Light Speed: Arena a připojení k internetu.**
+  Po rozmístění lodí vyfotíte arénu a aplikace vyhodnotí průběh střelby i výsledné skóre.
+
+  ## Příprava základní bitvy
+
+  Vyznačte arénu přibližně **75 × 75 cm**, doprostřed dejte dva asteroidy a připravte základnu každé flotily. Zamíchejte lodě: ve dvou použijte čísla 1–8, ve třech 2–8 a ve čtyřech 3–8. V aplikaci **Light Speed: Arena** nastavte odpovídající počet lodí.
+
+  ## Akční fáze
+
+  V každém **desetisekundovém intervalu** všichni současně otočí a umístí další loď. Dokud kartu držíte, smíte ji natočit a posunout; po puštění nebo vypršení intervalu už ne. Nepřekrývejte ani neposouvejte dříve položené karty, základny a asteroidy.
+
+  ## Konec hry a vyhodnocení
+
+  Po posledním intervalu vyfoťte v aplikaci celou arénu včetně všech rohů. Aplikace vyhodnotí mimo jiné zničené jednotky, minerály dopravené přeživšími loděmi a bonus za zachovanou základnu. Vyhrává nejvyšší skóre.
+
+  ## Asteroidy
+
+  **Běžný asteroid:** Zásah laserem vytěží tolik minerálů, kolik je síla paprsku. Každý minerál má hodnotu jednoho bodu, ale jen pokud loď, která ho vytěžila, přežije do konce bitvy.
+
+  Sponzorský efekt aktivujete otočením asteroidu na sponzorskou stranu při přípravě. Tyto asteroidy lze dál těžit. Otočit můžete jeden nebo oba.
+
+  ### Základní hra
+
+  - **Photonbright:** Po bitvě získá pět nejbližších přeživších lodí po **3 bodech navíc**.
+  - **Nova Snipe:** Každý laser, který ze vzdálenosti **větší než 28 cm** zasáhne nepřátelskou jednotku nebo vytěží minerály, přidá své flotile **3 body**.
+  - **Drift Cola:** Pokud laser těsně mine vlastní loď (projde přes kartu, ale ne přes její ilustraci) a přitom zasáhne nepřátelskou jednotku nebo vytěží minerály, získá jeho flotila **2 body**.
+  - **Astrofuelll:** Jakmile loď zasáhne tento asteroid, všechny její ostatní lasery získají **+1 k ničivé síle**.
+  - **Nugget:** Je poloviční, ale za zásah získáte **dvojnásobek minerálů** oproti běžnému asteroidu.
+  - **Destiny Ammo:** Po zásahu vystřelí na náhodnou nepřátelskou jednotku v dohledu. Výstřel má stejnou sílu jako paprsek, který asteroid zasáhl. Poškození je neutrální a nepřipisuje se žádné flotile.
+
+  ### Rozšíření Liga 56
+
+  - **Ray Rebuff:** Když štít sníží poškození lodi, zároveň odrazí paprsek po tečně v jeho původní síle. Poškození odrazem se nepřipisuje žádné flotile.
+  - **Void Jugglers:** Obrátí pořadí střelby. Jako první střílejí lodě s nejvyšším číslem, jako poslední ty s nejnižším.
+  - **Community Asteroid:** Nedá se zasáhnout ani z něj těžit. Paprsky jím proletí a získají **+1 k síle**.
+  - **Tablescope:** Lodě vzdálené alespoň **21 cm**, které mají přímý volný výhled na oko asteroidu, dostanou **+1 k síle všech laserů**.
+  - **Saferspace:** Na konci bitvy získá každý hráč s největším počtem minerálů bonus ve výši **poloviny svých bodů za minerály**, zaokrouhlené nahoru.
+  - **Live 4D:** Pokaždé, když se aktivuje štít, získá jeho majitel **1 bod**.
+  - **Space Xmas:** Všechny asteroidy jsou ve hře jen při střelbě lodí s **lichým číslem iniciativy**. Při sudých číslech nejsou ve hře.
+  - **Sorry! I’m Late:** Každá loď vstoupí do bitvy až při své vlastní iniciativě. Do té doby se počítá, jako by v aréně nebyla. Pravidla doporučují tento asteroid používat bez zvláštních schopností flotil.
+
+  ### Playmat
+
+  - **Billiard Arena:** Laser, který doletí na okraj arény, se od něj odrazí jako koule od mantinelu a pokračuje zpět do arény.
+  - **Torus Arena:** Laser, který vyletí z arény, se objeví na protějším okraji a pokračuje stejným směrem.
 language: cs

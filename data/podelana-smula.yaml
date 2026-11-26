@@ -1,0 +1,56 @@
+# Česká edice No Thanks!, Thorsten Gimmler; nejde o samostatné rozšíření Stroke of Luck.
+# BGG MCP ověřeno 2026-11-21: https://boardgamegeek.com/boardgame/12942
+# Doba 15 minut podle produktové stránky REXhry; česká pravidla i BGG uvádějí 20 minut.
+# Přehled vychází z českých pravidel REXhry (v1.0, © AMIGO 2017), ověřených v PDF na ZH.
+# Obal: https://www.zatrolene-hry.cz/galerie/15842/main_cz.large.webp?2542133027f9ee5afbfc74066c305a37
+# Převedeno do JPEG; práva náleží držitelům práv.
+name: Podělaná smůla
+bgg: 12942
+zh: podelana-smula-15842
+players: "3-7"
+playtime: "15"
+age: 8+
+weight: 1.13
+color: "#5C5147"
+language: cs
+description: |
+  **Podělaná smůla** je karetní hra, ve které se snažíte nasbírat
+  co nejméně trestných bodů. Kartu můžete odmítnout zaplacením žetonu,
+  ale někdy se vyplatí vzít ji i s žetony, které na ní nechali ostatní.
+
+  ## Příprava hry
+
+  1. **Největší klikař** ze skupiny zamíchá všech **33 karet s čísly 3–35** a devět z nich bez prohlížení vrátí do krabice. Zbývajících 24 položí doprostřed stolu lícem dolů.
+  2. Rozdá každému **11 žetonů při 3–5 hráčích**, **9 při 6 hráčích** nebo **7 při 7 hráčích**. Zbytek vrátí do krabice. Své žetony po celou hru schovávejte před ostatními.
+  3. Největší klikař také **začíná**: otočí vrchní kartu a položí ji lícem nahoru vedle balíčku.
+
+  ## Průběh tahu
+
+  - **Odmítněte kartu:** Položte na ni jeden svůj žeton. Na řadě je hráč po vaší levici a rozhoduje se o **téže kartě**. Karta může stůl oběhnout i několikrát.
+  - **Vezměte kartu:** Položte ji před sebe lícem nahoru a všechny žetony z ní přidejte do své zásoby. **Zůstáváte na řadě:** otočte další kartu a znovu se rozhodněte.
+  - **Nemáte žádný žeton?** Kartu musíte vzít. Pokud na ní nějaké žetony leží, hned je získáte a můžete je použít už na další kartu.
+
+  ## Konec hry a bodování
+
+  Hra končí, jakmile si někdo vezme poslední kartu. Skóre spočítejte takto:
+
+  - Každá **samostatná karta** přináší tolik záporných bodů, kolik je její hodnota.
+  - Z každé **nepřerušené postupky** se počítá jen nejnižší karta, také záporně. Karty v řadě můžete překrýt tak, aby všechna čísla zůstala vidět.
+  - Každý **zbývající žeton** přidá jeden kladný bod.
+
+  **Příklad:** Za karty 8, 9, 10 a 15 se čtyřmi žetony je výsledek **−8 − 15 + 4 = −19 bodů**. Vyhrává nejvyšší skóre: například −12 je lepší než −19 a výsledek může být i kladný.
+
+  **Tip:** Karta o jedna vyšší než vaše postupka vám nepřidá žádné trestné body. Naopak s kartou, která vám do postupky chybí, raději nepočítejte jistě: může být mezi devíti odloženými.
+links:
+  - type: rules
+    title: Česká pravidla REXhry (PDF, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/podelana-smula-15842/k-stazeni/pravidla-cz-17386/
+  - type: rules
+    title: Anglická pravidla No Thanks! (jiné vydání, PDF, AMIGO 2024)
+    url: https://blog.amigo-spiele.de/content/ap/rule/02455-GB-AmigoRule.pdf
+  - type: video
+    title: Představení hry (CZ, Planeta Her)
+    url: https://www.youtube.com/watch?v=AkEWM5UFIaI
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.rexhry.cz/produkt/podelana-smula

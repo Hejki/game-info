@@ -8,6 +8,9 @@ playtime: "120-180"
 weight: 2.74
 color: "#1D2831"
 links:
+  - type: other
+    title: Databáze Antares (web potřebný ke hře)
+    url: https://antaresdatabase.com
   - type: rules
     title: Česká pravidla (PDF, REXhry)
     url: https://www.rexhry.cz/storage/instructions/det.rulebook.cze_.web_.pdf

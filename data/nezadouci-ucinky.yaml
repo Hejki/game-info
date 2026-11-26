@@ -13,15 +13,29 @@ age: 14+
 weight: 1.12
 color: "#4D4033"
 description: |
-  **Nežádoucí účinky** jsou škodolibá karetní hra s černým humorem
-  a tématem duševních poruch. Začínáte s několika kartami potíží
-  a pomocí léků či terapie se jich snažíte zbavit dříve než soupeři.
-
-  Léčba ale otevírá nové možnosti útoku: vedlejší účinky léků mohou
-  soupeři využít k přidání dalších poruch a záchvaty vám komplikují tahy.
-  Rozhodujete se proto mezi vlastní léčbou a narušováním cizích plánů.
-  Vyhrává ten, kdo se jako první zbaví všech svých poruch.
+  **Nežádoucí účinky** jsou škodolibá karetní hra s černým humorem.
+  Léky vám pomáhají vypořádat se s kartami duševních poruch, ale zároveň
+  dávají soupeřům příležitost přidat vám další. Vyhrává ten, kdo jako
+  první nemá před sebou žádnou neléčenou poruchu.
   Hra pracuje s citlivými tématy nadsazeně a není zdravotním doporučením.
+
+  ## Příprava hry
+
+  Každému rozdejte **4 různé poruchy lícem nahoru** (v 6–8 hráčích jen 3).
+  Zbývající poruchy zamíchejte mezi ostatní karty a rozdejte každému
+  **4 karty do ruky**.
+
+  ## Průběh tahu
+
+  Doberte **2 karty** a zahrajte až **2 karty**. Na konci tahu odhoďte
+  přebytečné karty nad limit **6 v ruce**.
+
+  - **Lék** položte na svou odpovídající poruchu: od té chvíle se počítá jako léčená.
+  - **Poruchu** smíte přidat soupeři jen tehdy, pokud je uvedená mezi nežádoucími účinky některého jeho vyloženého léku a soupeř ji ještě nemá.
+  - **Terapie** odstraní jednu vaši neléčenou poruchu kromě třesavky. Kartu terapie i poruchy odhoďte.
+  - **Záchvat** okamžitě spustí účinek jedné soupeřovy neléčené poruchy.
+
+  Karty si můžete mezi sebou vyměňovat i mimo vlastní tah.
 links:
   - type: rules
     title: Česká pravidla (PDF, TTGames)

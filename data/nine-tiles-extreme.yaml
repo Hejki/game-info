@@ -14,4 +14,25 @@ description: |
 
   Předlohy mohou pracovat s různými vlastnostmi obrázků.
   Musíte proto správně rozpoznat zadání a pak rychle uspořádat své dílky.
+
+  *Přehled vychází z anglického popisu Oink Games a nezávislého přehledu téže hry.*
+
+  ## Příprava hry
+
+  Každý si vezme jednu sadu devíti oboustranných destiček. Zamíchejte karty předloh a položte je doprostřed.
+
+  ## Průběh kola
+
+  Otočte horní předlohu. Rub další karty určuje, zda se v mřížce **3 × 3** skládají **barvy**, nebo **tvary**. Všichni současně přesouvejte a otáčejte dílky. První hráč, který si vezme předlohu, ukáže výsledek: pokud je správný, kartu získá; za chybný dostane postih.
+
+  ## Konec hry
+
+  Vyhrává první hráč se čtyřmi splněnými předlohami. Po dvou chybných pokusech hráč vypadává.
+links:
+  - type: other
+    title: Popis principu skládání (EN, Oink Games)
+    url: https://oinkgames.com/en/games/analog/nine-tiles-extreme/
+  - type: other
+    title: Přehled průběhu a konce hry (EN, Board’s Eye View)
+    url: https://www.boardseyeview.net/post/nine-tiles-extreme
 language: cs

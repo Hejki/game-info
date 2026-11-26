@@ -62,6 +62,9 @@ Preferovaný zdroj je [kkjdaniel/bgg-mcp](https://github.com/kkjdaniel/bgg-mcp):
   Při nenalezení pole vynech, URL ani slug nikdy nekonstruuj odhadem.
 - Preferuj oficiální české PDF na webu vydavatele. Ověř obsah, titul a jazyk,
   nejen příponu a HTTP 200. PDF nemá být HTML chybová stránka.
+- Pro dohledání pravidel na Zatrolených hrách použij skill `zatrolene-rules`.
+  Pokud stažení vyžaduje přihlášení, odkazuj na detail dokumentu a označ to
+  v názvu odkazu; neuváděj PDF jako ověřené z obsahu, pokud nebylo dostupné.
 - Při sporu údajů preferuj pravidla konkrétní edice před marketingovým textem
   či obecnými parametry obchodu. Rozpor a zvolenou hodnotu zaznamenej.
 - Odkazuj na pravidla, nestahuj je do veřejného `data/` bez důvodu a oprávnění.
@@ -109,6 +112,10 @@ uživatelskou práci a nemaž ostatní hry.
 | `tools` | Pouze odkazy na skutečné existující nástroje; jinak vynech. |
 
 - Napiš původní shrnutí: o čem hra je, co hráči dělají a jaký mají cíl.
+  Veškerý text v `description`, včetně nadpisů a pravidlových přehledů,
+  piš vždy česky, i když jde o anglickou nebo jinou cizojazyčnou edici.
+  Pole `language` označuje jazyk konkrétního vydání hry, nikoli jazyk popisu;
+  kvůli českému popisu ho neměň.
   Nepřebírej dlouhé popisy obchodů ani celé pasáže pravidel. Neprozrazuj
   odemykaný obsah kampaně. Pravidlový tahák přidávej jen na zadání a ze zdrojů.
 - Pravidla, videa a zdroj popisu patří do strukturovaného seznamu `links`

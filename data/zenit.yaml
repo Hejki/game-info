@@ -24,6 +24,24 @@ description: |
   okamžitých účinků a dlouhodobého rozvoje vám pomůže získávat disky
   vlivu. Vítězství lze dosáhnout třemi způsoby: třemi disky jedné
   planety, čtyřmi disky různých planet nebo pěti libovolnými disky.
+
+  ## Příprava hry
+
+  Nachystejte desky planet, technologií a diplomacie, planetární disky a zásobu kreditů a zenitia. Při hře čtyř hráčů použijte týmovou stranu diplomacie a utvořte dvě dvojice.
+
+  ## Průběh tahu
+
+  Zahrajte jednu kartu z ruky a použijte ji pro jednu z těchto akcí:
+
+  - **Nábor agenta:** Vyložte jej k příslušné planetě, zaplaťte cenu sníženou o jeden kredit za každého dříve vyloženého agenta u téže planety a proveďte efekty zleva doprava.
+  - **Vývoj technologie:** Použijte druh agenta k postupu na příslušné technologické stupnici a zaplaťte zenitium.
+  - **Získání velvyslance:** Použijte kartu pro akci diplomacie namísto náboru.
+
+  Nakonec doplňte ruku a vyhodnoťte získání planetárních disků i obnovu desky.
+
+  ## Konec hry
+
+  Hra končí ihned získáním **tří disků jedné planety**, **čtyř disků různých planet** nebo **pěti disků v libovolné kombinaci**.
 links:
   - type: rules
     title: Česká pravidla (PDF, REXhry)

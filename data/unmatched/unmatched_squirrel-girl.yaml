@@ -7,11 +7,13 @@ age: 14+
 weight: 2.13
 color: "#F77A15"
 description: |
-  With horde of squirrels at her side it's time to eat nuts and kick buts! Then you'll know why they call her ... unbeatable.
+  **Squirrel Girl** vyráží do boje s celou hordou veverek po boku.
+  Vedle louskání oříšků jim jde i rozdávání ran. Její protivníci brzy
+  zjistí, proč se jí přezdívá nepřemožitelná.
 
-  ### Special ability - GO NUTS!
-  At the start of your turn, summon a squirrel in a space adjacent to Squirrel Girl.
-  Squirrels are small fighters. Do not start with any squirrels on the board.
+  ### Zvláštní schopnost
+  Na začátku svého tahu přivolejte veverku na pole sousedící se Squirrel Girl.
+  Veverky jsou malí bojovníci. Na začátku hry nejsou na plánu žádné veverky.
 
 links:
   - type: rules

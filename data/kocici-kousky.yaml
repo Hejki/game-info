@@ -23,6 +23,20 @@ description: |
 
   Hráč s nejnižším skóre získá žeton lahve. Kdo jako první nasbírá dva,
   vyhrává celou hru.
+
+  ## Příprava kola
+
+  Každý si rozloží zakryté karty do dvou stejně dlouhých řad a jednu libovolnou kartu odkryje. Zbytek tvoří pelíšek; jeho první odkrytá karta založí gauč. Začíná hráč s nejvyšším odkrytým číslem.
+
+  ## Průběh tahu
+
+  Doberte kartu z pelíšku nebo gauče a ukažte ji. Můžete jí nahradit kartu ve své poličce, nebo ji přidat k odkryté kartě tak, aby dohromady dávaly **11**; po zakrytí hrajete znovu. Kotě nahrazuje libovolnou hodnotu potřebnou k zakrytí. Kartu dobranou z pelíšku smíte také odložit a místo toho jednu vlastní kartu odkrýt.
+
+  Na konci tahu přesuňte na odpočívadlo karty z každého sloupce, v němž mají horní a spodní odkrytá pozice stejnou hodnotu. Dvě navrstvené karty se přitom počítají jako 11.
+
+  ## Konec kola a hry
+
+  Kolo končí, jakmile někdo nemá v poličce zakrytou kartu. Ostatní své karty odhalí a ještě zkontrolují shodné sloupce. Sečtěte poličku a odečtěte jeden bod za každou kartu na odpočívadle. Nejnižší skóre získává žeton lahve; **dva žetony** znamenají vítězství.
 links:
   - type: rules
     title: Česká pravidla (PDF, Albi)

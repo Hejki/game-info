@@ -26,4 +26,18 @@ description: |
   čímž zdokonalujete pilota i podporu týmu. Hody **kostkami** určují, jak dobře dokážete své akce provádět,
   což přímo ovlivňuje ovládání vozidla na náročných tratích. Správné zrychlování a zpomalování je klíčem k co
   nejefektivnějšímu průjezdu každou zatáčkou.
+
+  ## Příprava hry
+
+  Sestavte etapu podle pravidel vybrané tratě, připravte společnou nabídku karet a stupnice rychlosti a popularity. Každý si vezme desku závodního týmu, výchozí balíček a své tři kostky.
+
+  ## Průběh kola
+
+  1. **Hod:** Hoďte kostkami. Pokud má někdo v popularitě jednoznačné prvenství, dostane navíc kostku popularity. Černé kostky rizika vyhodnoťte hned, zbývající kostky rozdělte do polí podle hodnot.
+  2. **Jízda:** Používejte kostky k vyhodnocování aktivních karet. Rozhodujte, kdy investovat trakci nebo klíče, připravit se navigátorem nebo riskovat kvůli výkonu.
+  3. **Etapa a příprava:** Vyhodnoťte daný úsek a posuňte karty etapy. Poté připravte své desky a karty na další kolo.
+
+  ## Konec hry a bodování
+
+  Po dokončení poslední karty etapy přičtěte k průběžným rychlostním bodům hodnoty všech karet vlastního balíčku a bonus za popularitu. Odečtěte bod za každou kostku rizika v zásobě. Vyhrává nejvyšší součet, pak vyšší popularita a méně trvalého poškození.
 language: cs

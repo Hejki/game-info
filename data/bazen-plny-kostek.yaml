@@ -1,0 +1,61 @@
+# Dice Pool Party (2025), Christoph Cantzler a Torsten Marold; REXhry.
+# BGG MCP ověřeno 2026-11-21: https://boardgamegeek.com/boardgame/445045
+# Věk 10+ podle českého vydavatele; BGG/ZH uvádí 8+.
+# Česká pravidla na ZH ověřena pouze podle metadat; stažení vyžaduje přihlášení.
+# Původní přímé PDF na webu vydavatele vrací HTTP 404.
+# Obal: https://www.zatrolene-hry.cz/galerie/18154/main_cz.large.webp?25602c003d918793dbc639f5f642f778
+# Převedeno do JPEG; práva náleží držitelům práv.
+name: Bazén plný kostek
+bgg: 445045
+zh: bazen-plny-kostek-18154
+players: "2-8"
+playtime: "10-20"
+age: 10+
+weight: 1.09
+color: "#287383"
+language: cs
+description: |
+  **Bazén plný kostek** je rychlá postřehová hra, ve které se snažíte
+  během krátkého pohledu vyhodnotit co nejvýhodnější kombinaci kostek.
+  Za 12 kol vystřídáte všech 12 bodovacích kategorií. Každou smíte použít
+  jen jednou, takže záleží i na tom, kterou si necháte na později.
+
+  ## Příprava hry
+
+  1. Do obráceného víka krabice nasypte všech **12 kostek**. Víko slouží jako bazén a dno krabice jako kryt.
+  2. Každému dejte bodovací list a tužku. Na jednu partii použijte jeden sloupec.
+  3. Začíná ten, kdo si naposledy zaplaval.
+
+  ## Průběh kola
+
+  1. **Zatřeste a nakoukněte.** Hráč na řadě zatřese zakrytým bazénem, položí ho na stůl a odkryje jej asi na **3 sekundy**: „Tři, dva, jedna – žbluňk!“ Pak bazén znovu zakryje. Na kostky musí vidět všichni, včetně hráče, který třese. Pokud je některá kostka nakřivo nebo leží na jiné, zatřeste znovu.
+  2. **Tajně vyberte kategorii.** Každý označí křížkem jednu dosud nepoužitou kategorii ve svém sloupci. Ostatní vaši volbu zatím nevidí.
+  3. **Odkryjte a obodujte.** Až si vyberou všichni, znovu odkryjte bazén. Každý zapíše body za svou kategorii podle skutečného hodu, i kdyby to byla nula.
+  4. **Předejte bazén doleva.** Hráč po levici zatřese v dalším kole.
+
+  ## Bodovací kategorie
+
+  | Kategorie | Co se počítá |
+  | --- | --- |
+  | **Barvy** (6 kategorií) | Sečtěte hodnoty obou kostek zvolené barvy. Každá barva má vlastní řádek. |
+  | **Dvojice** | 10 bodů za každou dvojici se stejnou **barvou i hodnotou**. Dvě modré šestky a dvě bílé trojky dají dohromady 20 bodů. |
+  | **Jedničky, dvojky a trojky** | Do jedné kategorie sečtěte všechny kostky s hodnotou 1, 2 nebo 3 bez ohledu na barvu. |
+  | **Čtyřky, pětky a šestky** (3 kategorie) | Vyberte jeden ze tří řádků a sečtěte jen kostky s odpovídající hodnotou. Tři pětky dají 15 bodů. |
+  | **Celý bazén (Pool Party)** | Sečtěte hodnoty všech 12 kostek. |
+
+  ## Konec hry a vítězství
+
+  Ve **12. kole** po zatřesení kostky rovnou odkryjte a obodujte poslední zbývající kategorii. Vyhrává hráč s nejvyšším součtem. Při shodě rozhoduje vyšší skóre za **celý bazén**; pokud je i to stejné, hráči vítězství sdílejí.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/bazen-plny-kostek-18154/k-stazeni/oficialni-pravidla-rexhry-17937/
+  - type: rules
+    title: Anglická pravidla (PDF, Deep Print Games)
+    url: https://www.deep-print-games.com/wp-content/uploads/2026/02/DicePoolParty_Rules_web_EU_v1_0.pdf
+  - type: video
+    title: Videonávod, představení a dojmy (CZ, Chodské doupě)
+    url: https://www.youtube.com/watch?v=iAjBnFQkWs0
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.rexhry.cz/produkt/bazen-plny-kostek

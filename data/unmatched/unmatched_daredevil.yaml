@@ -7,13 +7,15 @@ age: 14+
 weight: 2.18
 color: "#db1f2a"
 description: |
-  "The Man Without Fear" is at his best when he is fighting through adversity.
-  This son of a boxer can withstand a brutal pounding and turn that pain into strength,
-  bursting with power just when the chips are down and options are running low.
+  **Daredevil**, „muž beze strachu“, vyniká právě tehdy, když bojuje
+  navzdory nepřízni osudu. Syn boxera dokáže vydržet tvrdé údery
+  a proměnit bolest v sílu. Největší odhodlání v sobě nachází ve chvíli,
+  kdy se situace zdá beznadějná a možnosti docházejí.
 
-  ### Special ability
-  DURING COMBAT: If you have 2 or fewer cards in your hand, you may BLIND BOOST your attack or defense.
-  (If you have other DURING COMBAT effects, choose the order.)
+  ### Zvláštní schopnost
+  **Během boje:** Pokud máte v ruce 2 nebo méně karet, můžete naslepo
+  posílit svůj útok nebo obranu. Máte-li další efekty vyhodnocované
+  během boje, zvolíte pořadí jejich vyhodnocení.
 
 links:
   - type: rules

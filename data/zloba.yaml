@@ -28,10 +28,27 @@ description: |
 
   Vedle soupeření dvou až čtyř hráčů nabízí hra také sólovou
   a kooperativní variantu se scénáři proti automatizovanému protivníkovi.
+
+  ## Příprava hry proti ostatním
+
+  Každý si zvolí frakci a vezme její desku, jednotky a schopnosti. Na očíslované oblasti mapy položte náhodné bodovací žetony a připravte akční kostky podle počtu hráčů.
+
+  ## Průběh kola
+
+  1. Předejte prvního hráče a vyhodnoťte bonusové akce z ovládaných oblastí. Pak všichni doplní posily, zdroje a hodí vlastní kostkou.
+  2. Hoďte společnými akčními kostkami a postupně si je rozeberte. Utrácejte je za těžbu, posily, přesuny nebo boj; zdroje můžete použít i na elitní jednotky.
+  3. Oboďte oblasti v jejich pořadí. Body získá hráč s největším počtem jednotek, při shodě nikdo. Kdo je v oblasti sám, získá bod navíc.
+
+  ## Konec hry
+
+  Dosáhne-li po bodování někdo alespoň 30 bodů, vyhrává nejvyšší skóre. Při shodě rozhoduje více ovládaných oblastí mimo pobřeží. Sólo a kooperace mají vlastní scénářové cíle.
 links:
   - type: rules
     title: Česká pravidla s opravami (PDF, Fox in the Box)
     url: https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_Wroth_Rulebook.pdf
+  - type: rules
+    title: Oficiální online pravidla (EN, Dized)
+    url: https://rules.dized.com/game/UQmJ5KgKTKadOoGUYjJG7A/wroth
   - type: video
     title: Videonávod (CZ, Pizin, Tabletop Simulator)
     url: https://www.youtube.com/watch?v=5H9PiwFf8A4

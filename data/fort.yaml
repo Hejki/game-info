@@ -20,6 +20,21 @@ description: |
   ale zůstanou na dvorku a mohou se přidat k soupeřově partě.
   Musíte tedy rozvíjet svůj balíček a zároveň se starat o jeho členy.
   O vítězi rozhodne výsledné skóre, včetně postaveného bunkru a zvláštních cílů.
+
+  ## Příprava hry
+
+  Připravte hráčské desky, park a stupnici vítězství. Výchozí balíček tvoří dva nejlepší kamarádi a osm dalších karet; při první hře je rozdejte náhodně.
+
+  ## Průběh tahu
+
+  1. Ukliďte svůj dvorek do odhazovacího balíčku. V prvním tahu tento krok přeskočte.
+  2. Můžete zahrát kartu a provést její veřejnou akci, soukromou nebo obě. Soupeři mohou veřejnou akci následovat odhozením karty se správným symbolem.
+  3. Zlanařte jednu kartu z parku, jeho balíčku nebo soupeřova dvorku a odložte ji do svého odhazovacího balíčku.
+  4. Odhoďte použité karty i nezahrané nejlepší kamarády. Ostatní karty z ruky vyložte na dvorek, kde je mohou vzít soupeři. Doberte pět nových karet.
+
+  ## Konec hry a bodování
+
+  Dokončete kolo, pokud někdo dosáhl 25 bodů, páté úrovně bunkru nebo došel balíček parku. Přičtěte body za bunkr, případné švindlování a Hrad z kolínek. Nejvyšší součet vyhrává; shodu rozhodne vyšší bunkr.
 links:
   - type: rules
     title: Česká pravidla (PDF, Fox in the Box)

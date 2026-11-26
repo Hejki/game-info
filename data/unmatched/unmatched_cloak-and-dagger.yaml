@@ -7,14 +7,17 @@ age: 14+
 weight: 2.13
 color: "#4686BB"
 description: |
-  Living light and living shadow. She assaults you with a Lightforce barrage. He strikes out from the Darkforce Dimension.
-  Fighting together in perfect balance, they will send you into the void.
+  **Cloak a Dagger** jsou živoucím stínem a světlem. Ona útočí přívaly
+  světelné energie, on vyráží z dimenze temnoty. Jejich dokonale sladěný
+  boj dokáže protivníka uvrhnout do prázdnoty.
 
-  ### Special ability - UMBRA
-  After you attack, if **CLOAK** dealt at least 2 combat damage, your opponent discards 1 card. 
-  
-  ### Special ability - REFRACTION
-  After you attack, if Dagger dealt at least 2 combat damage, gain 1 action.
+  ### Zvláštní schopnost – Cloak
+  Pokud Cloak při vašem útoku způsobí alespoň 2 zranění v boji,
+  soupeř po útoku odhodí 1 kartu.
+
+  ### Zvláštní schopnost – Dagger
+  Pokud Dagger při vašem útoku způsobí alespoň 2 zranění v boji,
+  získáte po útoku 1 akci.
 
 links:
   - type: rules

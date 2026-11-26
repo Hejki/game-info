@@ -115,6 +115,12 @@ neinstaluje a pro publikovaný web ani build není MCP potřeba.
 První ověřený průchod je zdokumentovaný v `references/dorfromantik-sakura.md`
 uvnitř skillu.
 
+Pro samotná pravidla můžeš použít `@zatrolene-rules`, např. „Stáhni česká
+pravidla hry Na louce“. Skill najde detail na Zatrolených hrách a rozliší
+veřejné PDF od stažení po přihlášení. Pokud soubor není veřejný, nabídne
+stažení přes [vyhrazený profil prohlížeče](.agents/skills/zatrolene-rules/SKILL.md#lokální-přihlášení-a-stažení).
+Přihlásíš se jednou přímo na webu; další stažení použijí uloženou relaci.
+
 Skill před buildem optimalizuje nový obrázek přes lokální ImageOptim, pokud
 je nainstalovaný. Používá současné nastavení aplikace (včetně schválené ztrátové
 komprese), ověří odstranění metadat a vypíše úsporu velikosti. Ostatní obrázky

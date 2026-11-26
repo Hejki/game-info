@@ -1,0 +1,51 @@
+# Česká základní hra Return to Dark Tower (2022), Old Dawg a Xzone; bez rozšíření.
+# Autoři: Tim Burrell-Saward, Isaac Childres, Noah Cohen, Rob Daviau,
+# Justin D. Jacobson a Brian Neff.
+# BGG MCP, identita a obtížnost ověřeny 2026-11-25:
+# https://boardgamegeek.com/boardgame/256680
+# Parametry 1-4, 10+, 100-120 minut podle BGG a Old Dawg; Xzone uvádí 14+ a 90-120.
+# České PDF obsahově ověřeno; potvrzuje nutnost oficiální aplikace a Bluetooth.
+# Video je české představení, nikoli úplný návod; český videonávod nebyl nalezen.
+# Čelní český obal: https://cdn.myshoptet.com/usr/www.old-dawg.cz/user/shop/orig/429_01-rtdt-box-front.png?69a775c9
+# Převedeno z PNG do JPEG a zmenšeno; práva náleží držitelům práv.
+name: Návrat do Temné věže
+bgg: 256680
+zh: navrat-do-temne-veze-12527
+players: "1-4"
+playtime: "100-120"
+age: 10+
+weight: 2.66
+color: "#342C30"
+language: cs
+description: |
+  **Návrat do Temné věže** je kooperativní fantasy dobrodružství,
+  ve kterém se hrdinové Čtyř království spojují proti zlu ukrytému
+  v tajemné věži. Putujete krajinou, plníte úkoly, očišťujete budovy
+  od lebek a bojujete s nepřáteli, abyste se připravili na závěrečný střet.
+
+  Každý hrdina má vlastní schopnosti a během partie získává vybavení,
+  spojence a další výhody. Musíte dobře hospodařit se zdroji a pomáhat
+  si navzájem, protože vliv věže postupně sílí. Vybraný společník a hlavní
+  protivník mění podobu výpravy; zvítězíte jen tehdy, když společně
+  splníte své poslání a porazíte zlosyna ve věži.
+
+  Ke hraní je **nezbytná oficiální aplikace na kompatibilním telefonu
+  nebo tabletu s Bluetooth**. Ta se propojuje s elektronickou věží,
+  řídí události a souboje a doplňuje hru světly, zvuky i pohybem věže.
+  České vydání obsahuje také pravidla kompetitivní varianty.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, Old Dawg)
+    url: https://www.old-dawg.cz/user/related_files/navrat-do-temne-veze-pravidla-cz-web.pdf
+  - type: video
+    title: Představení českého vydání (CZ, Old Dawg)
+    url: https://www.youtube.com/watch?v=lP_7lrhIg74
+  - type: other
+    title: Aplikace pro Android (Google Play)
+    url: https://play.google.com/store/apps/details?id=com.restorationgames.returntodarktower
+  - type: other
+    title: Aplikace pro iOS a iPadOS (App Store)
+    url: https://apps.apple.com/us/app/return-to-dark-tower/id1570832677
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.old-dawg.cz/navrat-do-temne-veze/

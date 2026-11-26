@@ -14,4 +14,22 @@ description: |
 
   Karty z Jiného světa nabízejí mocné schopnosti, ale přinášejí riziko šílenství.
   Vítězstvím v jednotlivých kolech sbíráte žetony Mýtu potřebné k výhře.
+
+  ## Příprava kola
+
+  Odložte Vejce vetřelce lícem vzhůru. Ostatní karty zamíchejte, jednu dejte stranou lícem dolů a každému rozdejte jednu. Ve dvou vyložte stranou navíc pět karet lícem vzhůru.
+
+  ## Průběh tahu
+
+  Doberte jednu kartu, jednu ze dvou vyložte, vyhodnoťte její efekt a potom ji odložte. Příčetný hráč používá příčetný efekt; nepříčetný si u karty z Jiného světa může vybrat.
+
+  Jakmile máte v odhazovací oblasti kartu z Jiného světa, jste do konce kola nepříčetní. Na začátku dalších tahů před dobráním otočte z balíčku tolik karet, kolik karet z Jiného světa máte odložených. Pokud mezi otočenými objevíte další kartu z Jiného světa, z kola vypadáváte. Otočené karty dejte do své odhazovací oblasti bez vyhodnocení efektů.
+
+  ## Konec kola a vítězství
+
+  Žeton Mýtu získá poslední zbývající hráč. Když už není co dobrat, místo toho ho dostane každý, kdo má mezi nevyřazenými nejvyšší kartu. Žeton otočte podle stavu své mysli. Hru vyhrávají **dva příčetné žetony**, **tři nepříčetné žetony** nebo úspěšné použití nepříčetného efektu Cthulhu. Oba druhy žetonů se sčítají odděleně.
+links:
+  - type: rules
+    title: Česká pravidla Asmodee (PDF, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/arkham-horror-lovecraftuv-dopis-17473/k-stazeni/oficialni-asmodee-pravidla-cz-17776/
 language: cs

@@ -15,6 +15,12 @@ description: |
   V soubojích kombinujete výsledky kostek se schopnostmi postav.
   Mezi výpravami se učíte nové dovednosti a získáváte vybavení.
 links:
+  - type: other
+    title: Aplikace ke hře (App Store, iOS/iPadOS)
+    url: https://apps.apple.com/cz/app/fateforge-chronicles-of-kaan/id6480123421
+  - type: other
+    title: Aplikace ke hře (Google Play, Android)
+    url: https://play.google.com/store/apps/details?id=com.mightyboards.ff.kaan.companion
   - type: rules
     title: Česká pravidla (PDF, REXhry)
     url: https://www.rexhry.cz/storage/instructions/01KJ3M2V2FVPV9JF9WVJTJR4CA.pdf

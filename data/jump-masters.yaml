@@ -15,11 +15,25 @@ links:
     url: https://chiptheorygames.com/products/jump-masters-deluxe-version
 description: |
   **Jump Masters!** jsou taktická týmová bitva inspirovaná čínskou dámou.
-  Na společné mapě přeskakujete překážky i další bojovníky a kombinujete
-  pohyb se schopnostmi hrdinů, kartami a kostkovými útoky.
+  Na společné mapě přeskakujete další bojovníky a kombinujete pohyb
+  se schopnostmi hrdinů. Kostky ukazují jejich aktuální energii.
 
   Terén a rozmístění postav určují, kde vzniknou příležitosti
   k dalším skokům a výhodným střetům.
 
   Kopie hry je v angličtině.
+
+  ## Příprava souboje dvou hráčů
+
+  Pro první partii zvolte arénu Pillars. Každý použije čtyři hrdiny, jejich karty a kostky. Postavte je do protilehlých nástupních zón s nejnižší hodnotou energie nahoře.
+
+  ## Průběh tahu
+
+  1. Pokud na začátku tahu ovládáte středový kopec nejvyšším součtem energie hrdinů na něm, získejte bod.
+  2. Jeden hrdina se pohne, nebo provede sérii skoků. Přeskok spojence obvykle zvyšuje energii o jedna až do maxima. Přeskok protivníka zahájí útok: oběma ubývá po bodu energie, dokud některý nepadne. Téhož hrdinu nepřeskakujte dvakrát v jedné sérii.
+  3. Poražené hrdiny nasaďte zpět do jejich nástupní zóny s nejnižší energií.
+
+  ## Konec hry
+
+  Poražený hrdina přináší druhé straně tolik bodů, kolik činí jeho maximální energie. Pokud padnou oba, body získá jen obránce. V duelu vyhrává první hráč s 20 body.
 language: en

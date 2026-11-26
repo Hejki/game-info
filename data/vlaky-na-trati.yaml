@@ -28,4 +28,18 @@ description: |
   Vyhrává hráč s nejvyšším skóre po dokončení společné tratě.
 
   Obtížnost v katalogu je vlastní odhad, nikoli hodnocení BGG.
+
+  ## Příprava hry
+
+  Připravte počáteční a konečnou stanici i obě zatáčky s místem na osm karet mezi sousedními úseky. Každý dostane arch, dvě lokomotivy a čtyři karty A. Z karet B vyložte čtyři do nabídky. Obě své lokomotivy postavte na jednu volnou startovní kolej.
+
+  ## Průběh tahu
+
+  1. Přiložte kartu z ruky nebo nabídky tak, aby všechny tři tratě navazovaly. Kartu nepřevracejte. Doplňuje se jen nabídka, ne ruka.
+  2. Všichni současně posuňte svou rychlejší lokomotivu na novou kartu a označte symboly stanice na svém archu. Na zatáčce navíc můžete posunout pomalejší lokomotivu zdarma.
+  3. Hráč na tahu může provést jednu volnou akci. Pomalejší lokomotiva díky ní může bodovat dříve projetá místa.
+
+  ## Konec hry a bodování
+
+  Po propojení celé trati nebo vyčerpání dobíracího balíčku dohrajte kolo. Každý smí ještě jednu závěrečnou volnou akci kromě přiložení další karty. Sečtěte body z archu a jeden bod za každou zbylou minci. Při shodě vítězí hráč s více mincemi.
 language: cs

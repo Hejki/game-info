@@ -35,6 +35,7 @@ function element() {
 function page(url, fetch, storage = new Map()) {
     const elements = new Map()
     const document = {
+        ...element(),
         getElementById(id) {
             if (!elements.has(id)) elements.set(id, element())
             return elements.get(id)
@@ -52,6 +53,7 @@ function page(url, fetch, storage = new Map()) {
             marked: { parse: text => `<p>${text}</p>` }, console: { error() {} },
         }),
         get: id => document.getElementById(id),
+        dispatchDocument: event => document.dispatchEvent(event),
         redirect: () => redirect,
     }
 }
@@ -115,6 +117,33 @@ test('index shows a flag after non-Czech game names only, before tool links', as
     assert.equal(english.children[2].role, 'img')
     assert.equal(english.children[2]['aria-label'], 'Hra není v češtině')
     assert.equal(english.children[4].href, '/tool.html')
+})
+
+test('Cmd+F focuses and selects catalogue search without intercepting other shortcuts or an open dialog', async () => {
+    const app = page('https://bg.hejki.org/', async () => ({ ok: true, json: async () => [] }))
+    await vm.runInContext(indexSource, app.context)
+    const search = app.get('game-search')
+    let focused = 0
+    let selected = 0
+    let prevented = 0
+    search.focus = () => focused++
+    search.select = () => selected++
+    const shortcut = { type: 'keydown', key: 'f', metaKey: true, preventDefault: () => prevented++ }
+    app.dispatchDocument(shortcut)
+    assert.equal(focused, 1)
+    assert.equal(selected, 1)
+    assert.equal(prevented, 1)
+    for (const overrides of [{ metaKey: false }, { ctrlKey: true }, { altKey: true }, { shiftKey: true }, { key: 'g' }]) {
+        app.dispatchDocument({ ...shortcut, ...overrides })
+    }
+    app.get('game-filter-dialog').open = true
+    app.dispatchDocument(shortcut)
+    app.get('game-filter-dialog').open = false
+    search.disabled = true
+    app.dispatchDocument(shortcut)
+    assert.equal(focused, 1)
+    assert.equal(selected, 1)
+    assert.equal(prevented, 1)
 })
 
 test('search filters names without case or accents and handles empty results and clearing', async () => {

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="288" viewBox="0 0 660 288" role="img" aria-labelledby="title desc">
+  <title id="title">Kočkombat – dosah jednotlivých destiček</title>
+  <desc id="desc">Kořist lze prohodit se všemi osmi sousedy. Kočka dosáhne o jedno až dvě pole rovně a pes kamkoli ve stejném řádku nebo sloupci. Výchozí destička je ve všech ukázkách ve třetím řádku a druhém sloupci.</desc>
+  <defs>
+    <rect id="panel" width="210" height="236" rx="16" fill="#192638" stroke="#42516a"/>
+    <pattern id="cells" width="34" height="34" patternUnits="userSpaceOnUse">
+      <rect x="2" y="2" width="30" height="30" rx="5" fill="#26384e" stroke="#506781"/>
+    </pattern>
+    <g id="target">
+      <rect x="2" y="2" width="30" height="30" rx="5" fill="#17483f" stroke="#71d9ad"/>
+      <circle cx="17" cy="17" r="4" fill="#a7f4ce"/>
+    </g>
+    <g id="start">
+      <rect x="2" y="2" width="30" height="30" rx="5" fill="#624225" stroke="#ffd286"/>
+      <path d="M17 9l8 8-8 8-8-8z" fill="#ffe3a7"/>
+    </g>
+    <g id="cat-reach">
+      <use href="#target" x="34" y="0"/>
+      <use href="#target" x="34" y="34"/>
+      <use href="#target" x="0" y="68"/>
+      <use href="#target" x="68" y="68"/>
+      <use href="#target" x="102" y="68"/>
+      <use href="#target" x="34" y="102"/>
+      <use href="#target" x="34" y="136"/>
+    </g>
+  </defs>
+
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#f2f6fd">
+    <g transform="translate(4 4)">
+      <use href="#panel"/>
+      <text x="105" y="30" font-size="21" font-weight="700">Kořist</text>
+      <g transform="translate(20 42)">
+        <rect width="170" height="170" fill="url(#cells)"/>
+        <use href="#target" x="0" y="34"/><use href="#target" x="34" y="34"/><use href="#target" x="68" y="34"/>
+        <use href="#target" x="0" y="68"/><use href="#target" x="68" y="68"/>
+        <use href="#target" x="0" y="102"/><use href="#target" x="34" y="102"/><use href="#target" x="68" y="102"/>
+        <use href="#start" x="34" y="68"/>
+      </g>
+      <text x="105" y="227" font-size="15" fill="#c5d6e9">Sousední pole i šikmo</text>
+    </g>
+
+    <g transform="translate(225 4)">
+      <use href="#panel"/>
+      <text x="105" y="30" font-size="21" font-weight="700">Kočka</text>
+      <g transform="translate(20 42)">
+        <rect width="170" height="170" fill="url(#cells)"/>
+        <use href="#cat-reach"/>
+        <use href="#start" x="34" y="68"/>
+      </g>
+      <text x="105" y="227" font-size="15" fill="#c5d6e9">1 nebo 2 pole rovně</text>
+    </g>
+
+    <g transform="translate(446 4)">
+      <use href="#panel"/>
+      <text x="105" y="30" font-size="21" font-weight="700">Pes</text>
+      <g transform="translate(20 42)">
+        <rect width="170" height="170" fill="url(#cells)"/>
+        <use href="#cat-reach"/>
+        <use href="#target" x="136" y="68"/>
+        <use href="#start" x="34" y="68"/>
+      </g>
+      <text x="105" y="227" font-size="15" fill="#c5d6e9">Celý řádek nebo sloupec</text>
+    </g>
+
+    <g transform="translate(4 251)" text-anchor="start" font-size="16">
+      <rect width="652" height="33" rx="10" fill="#192638" stroke="#42516a"/>
+      <use href="#start" transform="translate(16 5) scale(.66)"/>
+      <text x="44" y="22">Odkrytá destička</text>
+      <use href="#target" transform="translate(222 5) scale(.66)"/>
+      <text x="250" y="22">Pole, se kterým ji lze prohodit</text>
+    </g>
+  </g>
+</svg>

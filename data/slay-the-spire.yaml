@@ -13,6 +13,12 @@ links:
   - type: video
     title: Videonávod na deskovou hru (CZ, JOUOBCAST)
     url: https://www.youtube.com/watch?v=30OCO0qYaXk
+  - type: other
+    title: Volitelná aplikace k deskové hře (App Store, iOS/iPadOS)
+    url: https://apps.apple.com/cz/app/slay-the-spire-tbg-companion/id6498383481
+  - type: other
+    title: Volitelná aplikace k deskové hře (Google Play, Android)
+    url: https://play.google.com/store/apps/details?id=com.contention_games.slay_the_spire_tbg_companion
 description: |
   Ponořte se do kooperativního dobrodružství ve hře **Slay the Spire**, deskové adaptaci oceňované videohry,
   která spojuje prvky karetního deckbuildingu a rogue-like RPG. Sestavte si unikátní balíček karet,

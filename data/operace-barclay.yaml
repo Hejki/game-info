@@ -8,10 +8,40 @@ playtime: "25-40"
 weight: 2.14
 color: "#533922"
 description: |
-  **Operace Barclay** je asymetrický duel zpravodajských služeb
-  za druhé světové války. Jedna strana se snaží prosadit klamnou operaci,
-  druhá oddělit falešné informace od skutečných plánů.
+  **Operace Barclay** je karetní duel inspirovaný spojeneckou snahou
+  utajit vylodění na Sicílii v roce 1943. Jeden hráč vede spojeneckou
+  zpravodajskou službu **LCS** a maskuje skutečné plány. Druhý hraje
+  za německý **Abwehr** a snaží se odlišit skutečné cíle od klamných stop.
 
-  Pomocí karet budujete důvěryhodnost zpráv, odhadujete soupeřovy úmysly
-  a rozhodujete, kterým stopám věnovat omezenou pozornost.
+  ## Příprava hry
+
+  LCS tajně rozmístí žetony zpravodajských informací do **pěti oblastí
+  Středomoří**. Jedna skrývá hlavní invazi, druhá vedlejší invazi
+  a zbývající tři představují klamné cíle.
+
+  ## Průběh měsíce
+
+  1. **Vyložte tři karty lícem nahoru.** Budujete kombinaci podobnou
+     pokerové a zároveň dáváte soupeři vodítka, co byste mohli držet.
+  2. **Tajně tipněte vítěze.** Každý sází na to, kdo bude mít silnější
+     kombinaci na konci měsíce. Tipovat můžete i soupeře.
+  3. **Přidejte dvě karty lícem dolů.** Pak je odhalte a porovnejte
+     celé pětikaretní kombinace. Žetony důkazů se rozdělují za silnější
+     kombinaci, správný tip a převahu v průzkumu či nájezdech.
+  4. **Prověřte stopy.** Abwehr získané důkazy používá k odkrývání
+     žetonů v odpovídajících oblastech. Když důkaz vyhraje LCS, Abwehr
+     ho k odhalení použít nemůže.
+
+  Karty odložené lícem dolů do společného balíčku si můžete později
+  dobrat vy i soupeř. Můžete si tak schovat užitečnou kartu na později,
+  nebo soupeře nalákat na kartu, která mu nepomůže.
+
+  ## Konec hry
+
+  Abwehr vyhraje, pokud nejpozději do konce **šestého měsíce** odhalí
+  hlavní i vedlejší cíl invaze. Pokud se mu to nepodaří, vítězí LCS.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, Fox in the Box)
+    url: https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_Barclay_Rules.pdf
 language: cs

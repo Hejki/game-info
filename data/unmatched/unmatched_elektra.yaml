@@ -7,15 +7,19 @@ age: 14+
 weight: 2.18
 color: "#000000"
 description: |
-  This mystic assassin and her army of Hand ninjas attack from the shadows.
-  Strike her down, though, and she resurrects, stronger than ever.
+  **Elektra**, mystická nájemná vražedkyně, útočí ze stínů společně
+  s nindži organizace Ruka. Ani její porážka však nemusí znamenat konec:
+  dokáže vstát z mrtvých ještě silnější než předtím.
 
-  ### Special ability
-  The first time Elektra would be defeated, remove her and all Hand from the board.
-  She is not defeated. At the start of your next turn, Resurrect her. (Ignore effects with the RESURRECTED symbol.)
-  When Elektra Resurrects: Flip your health dial. Shuffle your discard pile into your deck.
-  Place Elektra and all Hand back onto the board with each fighter in a different zone.
-  (You must resolve effects with the RESURRECTED symbol.)
+  ### Zvláštní schopnost
+  Když má být Elektra poprvé poražena, odeberte ji i všechny nindži Ruky
+  z herního plánu. Elektra není poražena. Na začátku svého příštího tahu
+  ji vzkřísíte. Do té doby ignorujte efekty se symbolem vzkříšení.
+
+  Při vzkříšení otočte počítadlo zdraví a zamíchejte odhazovací balíček
+  do dobíracího. Vraťte Elektru i všechny nindži Ruky na plán tak,
+  aby byl každý bojovník v jiné zóně. Od této chvíle musíte vyhodnocovat
+  efekty se symbolem vzkříšení.
 
 links:
   - type: rules

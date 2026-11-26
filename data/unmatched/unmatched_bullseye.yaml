@@ -7,12 +7,13 @@ age: 14+
 weight: 2.18
 color: "#4585ba"
 description: |
-  The World's Greatest Assassin delights in the mayhem and chaos his job creates,
-  finishing every fight with a simple flick of his wrist. Bullseye can turn any object into a weapon,
-  slaying equally well with a shuriken or a pencil. No foe can escape his deadly accuracy, no matter how far they run.
+  **Bullseye** si libuje ve zmatku a chaosu, které jeho práce nájemného
+  zabijáka přináší. K ukončení souboje mu stačí pouhé švihnutí zápěstím.
+  Ve zbraň dokáže proměnit cokoli, od šurikenu po obyčejnou tužku.
+  Jeho smrtící přesnosti neunikne žádný protivník, ať uteče jakkoli daleko.
 
-  ### Special ability
-  Bullseye can attack from up to 5 spaces away (ignoring zones).
+  ### Zvláštní schopnost
+  Bullseye může útočit až na vzdálenost 5 polí bez ohledu na zóny.
 
 links:
   - type: rules

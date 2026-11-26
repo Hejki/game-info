@@ -13,6 +13,12 @@ links:
   - type: video
     title: Představení a ukázka hry s aplikací (CZ, POD VÍKEM)
     url: https://www.youtube.com/watch?v=OnEhM7eoimI
+  - type: other
+    title: Aplikace Hladové příšerky (App Store, iOS/iPadOS)
+    url: https://apps.apple.com/cz/app/yummy-yummy-monster-tummy/id1589529511
+  - type: other
+    title: Aplikace Hladové příšerky (Google Play, Android)
+    url: https://play.google.com/store/apps/details?id=com.luckyduckgames.yymt
 description: |
   _Z půdy dědečkovy chaty se ozývají podivné zvuky. Když vyjdete po schodech nahoru,
   všude pobíhají barevné chlupaté příšerky. Vypadají přátelsky, ale jsou opravdu hladové.

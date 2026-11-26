@@ -281,6 +281,13 @@ async function loadGameIndex() {
         updateViewButtons()
         search.addEventListener('input', filterGames)
         search.disabled = false
+        document.addEventListener('keydown', event => {
+            if (!event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || event.key.toLowerCase() !== 'f') return
+            if (search.disabled || document.getElementById('game-filter-dialog').open) return
+            event.preventDefault()
+            search.focus()
+            search.select()
+        })
         playersFilter.disabled = false
         durationFilter.disabled = false
         languageFilter.disabled = false

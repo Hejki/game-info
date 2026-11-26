@@ -23,7 +23,15 @@ description: |
   šetřit správné karty a využívat schopnosti hrdinů. Na zdolání
   jednoho dungeonu včetně závěrečného bosse máte pouhých pět minut.
   Po vítězství se můžete pustit do dalšího, obtížnějšího podzemí.
+  Oficiální časovač je volitelný; stačí i obyčejný časovač,
+  který jde snadno pozastavit a znovu spustit.
 links:
+  - type: other
+    title: Oficiální časovač (App Store, iOS/iPadOS)
+    url: https://apps.apple.com/cz/app/five-minute-dungeon-timer/id1157733432
+  - type: other
+    title: Oficiální časovač (Google Play, Android)
+    url: https://play.google.com/store/apps/details?id=com.Wiggles3D.FiveMinuteDungeonTimer
   - type: rules
     title: Anglická pravidla včetně rozšíření (PDF, Wiggles 3D)
     url: https://wiggles3d.com/wp-content/uploads/5MD-EN.pdf

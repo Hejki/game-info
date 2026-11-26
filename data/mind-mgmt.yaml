@@ -24,14 +24,36 @@ description: |
   Náborář vyhraje, pokud získá dost rekrutů nebo unikne do vypršení času;
   agenti zvítězí jeho zajetím. Doprovodná aplikace umožňuje také sólo
   či kooperativní hru proti automatickému protivníkovi.
+
+  ## Příprava hry
+
+  Jeden hráč je Náborář, ostatní společně vedou Odpadlé agenty. Náborář za zástěnou připraví tajnou mapu a své cílové zajímavosti; agenti hrají na veřejném plánu. Pro první partii použijte výukovou misi.
+
+  ## Průběh hry
+
+  - **Náborář** tajně zapisuje kroky a postupuje na ukazateli času. Návštěvy cílových zajímavostí přinášejí rekruty. V plné hře navíc využívá iluze a nesmrtelné.
+  - **Odpadlí agenti** se pohybují po městě, ptají se na navštívené zajímavosti a zpřesňují stopy akcí Odhalení. Akce Zajmutí uspěje jen v lokaci, kde právě Náborář je.
+
+  ## Konec hry
+
+  Agenti vyhrají zajetím Náboráře nebo pokud už se nemůže pohnout. Náborář zvítězí dosažením času **14:00** nebo kontaktováním **9 rekrutů** ve výukové misi; v plné hře platí **16:00** a **12 rekrutů**.
 links:
   - type: rules
     title: Česká pravidla (PDF, Fox in the Box)
     url: https://foxinthebox.cz/image/catalog/ke-stazeni/CZ_RULEBOOK_MIND_MGMT.pdf
+  - type: rules
+    title: Česká pravidla Fox in the Box (PDF, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/mind-mgmt-hra-o-psychicke-spionazi-12192/k-stazeni/oficialni-pravidla-fox-in-the-box-15529/
   - type: video
     title: Představení hry (CZ, Deskárna)
     url: https://www.youtube.com/watch?v=56RDtLkimK8
   - type: other
     title: Stránka českého vydavatele
     url: https://foxinthebox.cz/mind-mgmt
+  - type: other
+    title: MIND MGMT Assistant pro sólo a kooperaci (App Store, iOS/iPadOS)
+    url: https://apps.apple.com/cz/app/mind-mgmt-assistant/id1579210331
+  - type: other
+    title: MIND MGMT Assistant pro sólo a kooperaci (Google Play, Android)
+    url: https://play.google.com/store/apps/details?id=com.OffthePageGames.MINDMGMTAssistant
 language: cs

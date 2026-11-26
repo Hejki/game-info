@@ -20,5 +20,19 @@ description: |
   pro jejich speciální schopnosti. Díky nim se můžete podívat na karty soupeřů, měnit je a přesunovat nebo třeba odehrát tah navíc.
   Když si myslíte, že máte před sebou nejmenší součet karet, stačí zvolat „Sladké prdelky“ a spustí se konec kola.
   Poté, co ostatní hráči odehrají poslední tah, se body spočítají. Jinak se hraje na šest kol a vítězem se stává ten, kdo má
-  poté nejnižší součet.Pamatujte si, co máte za karty, blafujte a zatopte svým spoluhráčům!
+  poté nejnižší součet.
+
+  ## Příprava kola
+
+  Každý dostane šest karet lícem dolů do mřížky **3 × 2** a tajně se jednou podívá na dvě z nich. Ze zbytku vytvořte dobírací balíček a první odkrytou kartou založte odkládací hromádku.
+
+  ## Průběh tahu
+
+  - Doberte vrchní kartu z balíčku nebo z odkládací hromádky. Můžete jí nahradit jednu zakrytou kartu, nebo ji odložit a jednu vlastní kartu odkrytím zablokovat.
+  - Dobranou kartou smíte najednou nahradit tři nebo více zakrytých karet stejné hodnoty; u stejných akčních karet stačí dvě. Když se spletete, necháte si všechny karty včetně dobrané.
+  - Efekt akční karty použijete jen při dobrání ze zakrytého balíčku: nahlédnutí na kartu, výměna zakrytých karet nebo dva další tahy. Kartu pak odložte.
+
+  ## Konec kola a hry
+
+  Konec kola spustí zvolání „Sladké prdelky!“ na konci tahu nebo odkrytí poslední zakryté karty ve vlastní mřížce. Ostatní mají ještě jeden tah. Sečtěte hodnoty všech svých karet. Pokud hráč, který kolo ukončil, nemá nejnižší součet, jeho skóre se zdvojnásobí; záporný součet se nezdvojnásobuje. Po **šesti kolech** vyhrává nejnižší celkové skóre.
 language: cs

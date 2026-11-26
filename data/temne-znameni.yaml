@@ -14,4 +14,27 @@ description: |
 
   Za úspěchy získáváte vybavení a temná znamení potřebná k uzavření brány.
   Musíte jich shromáždit dost dříve, než se probudí Prastarý.
+
+  *Přehled vychází z revidovaných anglických pravidel základní hry. České PDF se nepodařilo ověřit.*
+
+  ## Příprava hry
+
+  Zvolte Prastarého a vyšetřovatele. Připravte vstup do muzea, hodiny na půlnoci a šest odkrytých dobrodružství. Vyšetřovatelé začínají u vstupu se svými počátečními zdroji; vyhodnoťte první kartu mýtu.
+
+  ## Průběh tahu
+
+  1. **Pohyb:** Zůstaňte na místě nebo se přesuňte ke vstupu či na odkryté dobrodružství.
+  2. **Vyhodnocení:** U vstupu využijte tamní akci. Na dobrodružství plňte řádky pomocí výsledků kostek. Použité kostky odložte na splněný řádek a zbylými házejte dál. Po neúspěšném hodu jednu kostku vyřaďte. Za splnění všech úkolů získáte odměnu, jinak přijmete postih.
+  3. **Hodiny:** Posuňte ručičku o tři hodiny. Při půlnoci vyhodnoťte půlnoční efekty a novou kartu mýtu.
+
+  ## Konec hry
+
+  Společně vyhrajete nasbíráním počtu temných znamení z karty Prastarého. Zaplní-li se jeho stupnice zkázy dřív, probudí se a zbývá poslední šance porazit ho v přímém střetu.
+links:
+  - type: rules
+    title: Česká pravidla Blackfire (PDF, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/temne-znameni-2162/k-stazeni/pravidla-blackfire-6269/
+  - type: rules
+    title: Anglická revidovaná pravidla (PDF, Fantasy Flight Games)
+    url: https://images-cdn.fantasyflightgames.com/ffg_content/Elder%20Sign/support/SL05_ES_Revised_Rulebook.pdf
 language: cs

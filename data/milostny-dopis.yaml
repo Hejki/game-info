@@ -14,4 +14,20 @@ description: |
 
   Kolo vyhraje poslední zbývající hráč nebo držitel nejsilnější karty.
   Cílem je získat potřebný počet přízně a doručit svůj dopis princezně.
+
+  ## Příprava kola
+
+  Zamíchejte 21 karet postav, jednu odložte bez prohlížení a každému rozdejte jednu. Ve dvou odložte navíc tři odkryté karty. První kolo zahájí ten, kdo naposledy napsal dopis rukou.
+
+  ## Průběh tahu
+
+  Doberte jednu kartu, jednu ze dvou vyložte před sebe a proveďte její efekt. Druhá zůstane tajně v ruce. Jste-li vyřazeni, odložte kartu z ruky bez provedení jejího efektu a další tahy až do konce kola vynechejte.
+
+  ## Konec kola a hry
+
+  Žeton přízně získá poslední hráč ve hře nebo při vyčerpání balíčku každý nevyřazený hráč s nejvyšší kartou. Další kolo začíná některý z vítězů předchozího. K výhře je třeba **6 žetonů ve dvou, 5 ve třech, 4 ve čtyřech a 3 v pěti či šesti**.
+links:
+  - type: rules
+    title: Česká pravidla vydání 2019 (PDF, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/milostny-dopis-edice-2019-9545/k-stazeni/milostny-dopis-2019-ceska-pravidla-12950/
 language: cs

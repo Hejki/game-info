@@ -15,5 +15,26 @@ description: |
   nárazy, nebezpečný terén i provoz na silnici.
 
   Každý hráč ovládá několik vozidel s odlišnými vlastnostmi.
-  Cílem je dostat alespoň jedno z nich přes cílovou čáru jako první.
+  Vyhrajete dojezdem do cíle nebo jako poslední závodník s pojízdným vozem.
+
+  *Přehled vychází z anglických pravidel edice Maximum Chrome. České PDF se nepodařilo ověřit.*
+
+  ## Příprava základního závodu
+
+  Sestavte tři silniční úseky, rozmístěte skryté překážky a připravte žetony poškození. Každý si vezme auta, vrtulník a pohybové kostky své posádky. Přehled nezahrnuje volitelné moduly souborné edice.
+
+  ## Průběh kola
+
+  Hoďte pohybovými kostkami. V tahu přidělte kostku pojízdnému autu, které v tomto kole ještě nejelo. Před jízdou smíte jednou za kolo zaplatit další kostkou povel. Pak jeďte, vyřešte překážky a srážky a případně vystřelte na cíl před vozem. Pokud už jela všechna vaše pojízdná auta, můžete dříve použité auto posunout o jedno pole.
+
+  ## Konec hry
+
+  Při postupu za přední okraj se obvykle posune celá trať; vozy na odstraňovaném zadním úseku vypadnou. Při vyřazení hráče se přidá cílová čára k přednímu úseku. Vítězí první auto na cílové čáře nebo poslední hráč s pojízdným autem.
+links:
+  - type: rules
+    title: Česká pravidla Maximálního chrómu (PDF, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/pekelna-jizda-vendeta-maximalni-chrom-14545/k-stazeni/oficialni-finalni-pravidla-maximalni-chrom-17906/
+  - type: rules
+    title: Anglická pravidla edice Maximum Chrome (PDF, Restoration Games)
+    url: https://restorationgames.com/wp-content/uploads/2023/08/MaximumChromeRulebook-8-pages.pdf
 language: cs

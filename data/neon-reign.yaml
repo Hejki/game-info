@@ -7,12 +7,31 @@ age: 14+
 weight: 1.86
 color: "#552C60"
 description: |
-  **Neon Reign** je karetní bojovka inspirovaná arkádovými videohrami.
-  Vyberete si hrdinu, skládáte kombinace úderů a kopů a hledáte
-  správný okamžik pro obranu i využití zvláštní síly.
+  **Neon Reign** přenáší arkádovou bojovku na stůl. Karty joysticku
+  a tlačítek skládáte do komb, která mohou přidat poškození, léčení
+  nebo štíty. Každý z 12 hrdinů má vlastní schopnost a speciální útok
+  či efekt **Star Power**.
 
-  Cílem je vyčerpat soupeřovy životy. Kromě souboje dvou hráčů
-  nabízí hra také sólového protivníka. Kopie je v angličtině.
+  ## Příprava duelu
+
+  Každý si vybere hrdinu a vezme si vlastní akční balíček. Oba začínají
+  s **25 životy** a **7 kartami v ruce**.
+
+  ## Průběh tahu
+
+  - **Útok:** Zahrajte 1–3 karty joysticku nebo tlačítek. Soupeř může odpovědět až dvěma obrannými kartami a narušit tak vaše kombo.
+  - **Doplnění ruky:** Místo útoku doberte do 7 karet a ukončete tah.
+
+  Při útoku se nejdřív vyhodnotí protiakce obránce, potom joystickové
+  efekty a nakonec poškození z tlačítek. Jakmile hrdina nasbírá svůj
+  předepsaný počet hvězd, jeho **Star Power** se spustí automaticky
+  a soupeř ji nemůže zablokovat.
+
+  ## Konec duelu a sólo
+
+  Soupeře porazíte, když mu snížíte životy na **0**. Při současném
+  vyřazení obou hrdinů nastává dvojité KO. V sólovém režimu řídí útoky
+  a obranu soupeře samostatný balíček a lze zvolit jednu ze tří obtížností.
 links:
   - type: rules
     title: Anglická pravidla (PDF, Neon Knight Games; Dropbox)

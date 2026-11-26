@@ -25,9 +25,25 @@ description: |
   a pomáhají vám postupovat po mapě. Oboustranný plán nabízí dvě odlišné
   výpravy. Po osmi dnech vítězí hráč, který získá nejvíce světla za
   společníky, svou cestu a další nasbírané odměny.
+
+  ## Příprava hry
+
+  Zvolte stranu desky cesty, vyberte si dobrodruhy a připravte jejich výchozí kostky. Na desku setkání rozložte společníky a malé kostky podle jejich polí.
+
+  ## Průběh dne
+
+  1. **Ráno:** V pořadí si vezměte společníka i kostky a stopy z jeho místa.
+  2. **Dopoledne:** Všichni hoďte kostkami. Jedno opakování hodu dovoluje přehodit jednu nebo dvě kostky; za tři opakování můžete jednu kostku nastavit podle volby.
+  3. **Poledne:** Vyhodnoťte karty dobrodruha a společníků podle symbolů na kostkách.
+  4. **Odpoledne:** Použijte výsledky i k postupu na desce cesty. Způsob pohybu závisí na zvoleném dobrodružství.
+  5. **Večer:** Vraťte malé kostky na setkání podle jejich symbolů a vyložte nové společníky.
+
+  ## Konec hry a bodování
+
+  Po osmi dnech přičtěte k průběžným zábleskům světla body z dobrodruha, společníků, cesty a dalších získaných odměn. Nejvíc záblesků světla vyhrává.
 links:
   - type: rules
-    title: Česká pravidla (Zatrolené hry, stažení vyžaduje přihlášení)
+    title: Česká pravidla (PDF, Zatrolené hry)
     url: https://www.zatrolene-hry.cz/spolecenska-hra/svetlonos-11466/k-stazeni/pravidla-12395/
   - type: video
     title: Představení hry (SK, iHRYsko)
