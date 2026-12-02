@@ -14,4 +14,47 @@ description: |
 
   Body získáváte za navazující dlaždice a dokončené vzory. Přebytečné kameny
   naopak přinášejí postihy, takže záleží také na správném načasování výběru.
+
+  ## Příprava hry
+
+  Všichni použijte barevnou stranu plánu a nastavte počítadla na nulu.
+  Do sáčku dejte všech 100 dlaždic. Připravte **5 výloh ve dvou,
+  7 ve třech a 9 ve čtyřech**. Do každé vylosujte **4 dlaždice**.
+
+  ## Výběr dlaždic
+
+  1. Vezměte **všechny dlaždice jedné barvy** buď z jedné výlohy, nebo ze středu stolu. Pokud berete z výlohy, její zbytek přesuňte doprostřed.
+  2. Pokud jste v tomto kole první, kdo bere ze středu, položte **žeton začínajícího hráče** na první volné políčko podlahy zleva. Příští kolo začínáte vy.
+  3. Vybrané dlaždice ukládejte do **jedné přípravné řady** zprava doleva. V řadě smí být jen jedna barva a ta ještě nesmí být v odpovídající řadě stěny. Přebytek nebo dlaždice, které nechcete použít, dejte na podlahu zleva doprava.
+
+  ## Obkládání a bodování kola
+
+  Když ve výlohách ani uprostřed nic nezbývá, postupujte po přípravných
+  řadách **shora dolů**. Z každé plné řady přesuňte nejpravější dlaždici
+  na políčko stejné barvy v odpovídajícím řádku stěny. Ostatní dlaždice
+  z této řady odložte do krabice; neúplné řady zůstávají do dalšího kola.
+
+  - **Samostatná dlaždice:** 1 bod.
+  - **Navazující dlaždice:** Pokud nová dlaždice sousedí s další vodorovně, získáte bod za každou dlaždici v souvislé vodorovné řadě včetně nové. Totéž platí svisle. Pokud navazuje v obou směrech, sečtěte oba výsledky: vodorovná trojice a svislá dvojice dají **5 bodů**.
+  - **Podlaha:** Odečtěte postih za každé obsazené políčko, včetně žetonu začínajícího hráče. Skóre nesmí klesnout pod nulu. Podlahu pak vyprázdněte.
+
+  Pokud hra nekončí, doplňte výlohy opět po čtyřech dlaždicích.
+  Když se sáček vyprázdní, nasypte do něj odložené dlaždice z krabice.
+
+  ## Konec hry
+
+  Hra končí po obodování kola, ve kterém někdo dokončí vodorovnou
+  řadu pěti dlaždic na stěně. Každý si přičte **2 body za úplnou řadu**,
+  **7 za úplný sloupec** a **10 za každou barvu se všemi pěti dlaždicemi
+  na stěně**. Vítězí nejvyšší skóre, při shodě rozhodne počet úplných
+  vodorovných řad. Trvá-li shoda, hráči vítězství sdílejí.
+
+  **Varianta se šedou stěnou:** Při obkládání vyberte libovolné volné
+  políčko v odpovídající řadě, ale žádná barva se nesmí opakovat v řadě
+  ani ve sloupci. Pokud dlaždici nelze umístit, celá přípravná řada jde
+  na podlahu.
+links:
+  - type: rules
+    title: Česká pravidla Azul Mini (PDF, MINDOK)
+    url: https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2023/05/05092005/azul-mini-pravidla-na-web.pdf
 language: cs

@@ -12,6 +12,51 @@ description: |
   Vykládáte bojovníky do řad, využíváte jejich schopnosti a připravujete
   kombinace, které vám dají převahu v jednotlivých bitvách.
 
-  Záleží na pořadí vykládání, propojení klanů i správném načasování akcí.
-  Kopie hry je v angličtině.
+  ## Příprava hry
+
+  Oddělte karty vítězných bodů a kartu výhody. Gobliny zamíchejte
+  do společného dobíracího balíčku. Každý si dobere **10 karet**,
+  **7 si nechá** a zbylé 3 odhodí. Náhodně určený hráč dostane kartu
+  výhody a začíná.
+
+  ## Tah hráče
+
+  V tahu proveďte jednu akci:
+
+  - **Nábor:** Přidejte goblina do řady jeho úrovně. Každá řada se plní zleva doprava a pojme nejvýše 5 karet.
+  - **Mutace:** Zaplaťte cenu uvedenou na goblinovi odhozením karet z ruky a nahraďte ho jiným goblinem stejné úrovně. Při zombie mutaci můžete náhradu vzít i z odhazovacího balíčku.
+  - **Pas:** Do konce kola už nehrajete. Jakmile někdo pasuje poprvé, každému ze soupeřů zbývají nejvýše **3 tahy**.
+
+  ### Koho můžete naverbovat
+
+  | Úroveň | Podmínka náboru |
+  | --- | --- |
+  | I – Bakuto | První Bakuto je zdarma. Pokud už máte Bakuta stejného klanu, další je také zdarma; za nový klan odhoďte 2 karty z ruky. |
+  | II – Hrdina | Musíte mít Bakuta stejného klanu. Hrdinů nesmí být víc než Bakutů. |
+  | III – Ôzeki | Musíte mít Bakuta i hrdinu stejného klanu. Ôzekiů nesmí být víc než hrdinů. |
+
+  Goblini nemusejí být přímo nad sebou. Podmínky klanu kontrolujte
+  při náboru; pozdější ztráta goblina sama o sobě neodstraní už vyložené
+  karty vyšších úrovní.
+
+  ## Velká bitva a další kolo
+
+  Když už nikdo nemá další tah, sečtěte bojovou sílu svých goblinů.
+  Zajatí goblini otočení lícem dolů se do síly nepočítají. Nejsilnější
+  armáda získá **1 vítězný bod**. Při remíze ho získá jen držitel karty
+  výhody, pokud je mezi nejlepšími; jinak ho získají všichni dělení první.
+
+  Armády zůstávají na stole. Na začátku dalšího kola osvoboďte zajaté
+  gobliny a doberte do **7 karet minus vlastní vítězné body**. Máte-li už
+  více karet, neodhazujete je. Začíná aktuální držitel karty výhody.
+
+  ## Vítězství
+
+  Vyhrává hráč, který získá **3 vítězné body**. Okamžitě vyhráváte také,
+  pokud máte v armádě **15 goblinů celkem** nebo **9 goblinů téhož
+  klanu lícem nahoru**.
+links:
+  - type: rules
+    title: Český překlad pravidel (PDF, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/gosu-2-tactics-3103/k-stazeni/pravidla-19930/
 language: en

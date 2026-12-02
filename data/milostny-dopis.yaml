@@ -23,6 +23,24 @@ description: |
 
   Doberte jednu kartu, jednu ze dvou vyložte před sebe a proveďte její efekt. Druhá zůstane tajně v ruce. Jste-li vyřazeni, odložte kartu z ruky bez provedení jejího efektu a další tahy až do konce kola vynechejte.
 
+  ## Postavy a jejich schopnosti (vydání 2019)
+
+  | # | Postava | Počet | Schopnost |
+  | :---: | --- | :---: | --- |
+  | 0 | **Špionka** | 2 | Pokud jste na konci kola jediný dosud nevyřazený hráč, který zahrál nebo odhodil Špionku, získáte 1 žeton přízně navíc. Za dvě Špionky stále dostanete jen jeden žeton. |
+  | 1 | **Strážný** | 6 | Vyberte soupeře a pojmenujte jinou postavu než Strážného. Má-li ji v ruce, vypadává z kola. |
+  | 2 | **Kněz** | 2 | Tajně se podívejte na kartu v ruce vybraného soupeře. |
+  | 3 | **Baron** | 2 | Tajně porovnejte svou kartu s kartou vybraného soupeře. Nižší hodnota vypadává, při shodě nevypadne nikdo. |
+  | 4 | **Služebná** | 2 | Až do začátku vašeho příštího tahu vás ostatní nemohou zvolit jako cíl efektu karty. |
+  | 5 | **Princ** | 2 | Vyberte kteréhokoli hráče, i sebe. Odhodí kartu z ruky a dobere si novou. Je-li balíček prázdný, použije zakrytou kartu odloženou při přípravě. Odhodí-li Princeznu, vypadává a nedobírá. |
+  | 6 | **Kancléř** | 2 | Doberte až dvě karty. Jednu kartu z celé ruky si nechte a ostatní vraťte lícem dolů dospod balíčku v libovolném pořadí. Je-li balíček prázdný, karta nemá efekt. |
+  | 7 | **Král** | 1 | Vyměňte si kartu v ruce s vybraným soupeřem. |
+  | 8 | **Hraběnka** | 1 | Při výběru karty k zahrání ji musíte zahrát, pokud máte v ruce i Krále nebo Prince. Smíte ji zahrát i dobrovolně. Druhou kartu neukazujete. |
+  | 9 | **Princezna** | 1 | Zahrajete-li ji nebo ji z jakéhokoli důvodu odhodíte, okamžitě vypadáváte z kola. |
+
+  Když není žádný soupeř platným cílem, efekt Strážného, Kněze, Barona
+  nebo Krále se neprovede. U Prince v takové situaci musíte vybrat sebe.
+
   ## Konec kola a hry
 
   Žeton přízně získá poslední hráč ve hře nebo při vyčerpání balíčku každý nevyřazený hráč s nejvyšší kartou. Další kolo začíná některý z vítězů předchozího. K výhře je třeba **6 žetonů ve dvou, 5 ve třech, 4 ve čtyřech a 3 v pěti či šesti**.

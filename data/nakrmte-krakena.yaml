@@ -22,6 +22,43 @@ description: |
   zkoušíte odhalit spojence i zrádce, zatímco ostatní přesvědčujete
   o vlastní nevině. Vyhraje frakce, které se podaří prosadit svůj cíl;
   důvěra na palubě přitom mizí rychleji než pevnina za obzorem.
+
+  ## Příprava a tajné týmy
+
+  Na první partii použijte mapu **rychlé cesty**; dlouhá je pro zkušenější
+  skupinu 7–11 hráčů. Postavte loď na start, připravte karty plavby
+  podle mapy a dejte každému **3 bambitky**. Podle karty posádky rozdejte
+  tajné frakční žetony. Piráti se před hrou tajně poznají; kult společné
+  seznámení nemá. Rozdejte také karty postav. Kdo dostane kartu Kapitán,
+  odhalí ji, převezme velení a vezme si jinou náhodnou postavu.
+
+  ## Průběh kola
+
+  1. **Jmenování lodivodů:** Kapitán vybere dva různé hráče jako prvního důstojníka a kormidelníka. Nesmí jmenovat sebe ani hráče mimo službu.
+  2. **Otázka loajality:** Všichni kromě kapitána tajně zvolí, kolik bambitek ukážou, a odhalí je současně. Ke vzpouře je třeba **3 bambitek v 5–7 hráčích, 4 v 8–9 a 5 v 10–11**. Po úspěšné vzpouře se ukázané bambitky odhodí a nový kapitán znovu jmenuje lodivody. Při neúspěchu si hráči bambitky nechají.
+  3. **Plavba:** Kapitán a první důstojník si každý doberou dvě karty plavby a jednu tajně vyberou. Vybrané karty se promíchají v lodním deníku. Kormidelník jednu z nich zahodí a kapitán druhou odhalí. Při výběru se nemluví; teprve po odhalení můžete říct, co jste údajně měli v ruce.
+  4. **Vyhodnocení a mimo službu:** Posuňte loď po šipce barvy odhalené karty, vyhodnoťte případnou akci cílového pole a pak akci karty. Po plavbě je v 5–6 hráčích mimo službu kormidelník, v 7–8 také první důstojník a v 9–11 všichni tři lodivodi. Dosavadní hráči mimo službu se vracejí.
+
+  Při úspěšné vzpouře se kapitánem stane ten, kdo ukázal nejvíc bambitek.
+  Při shodě dosavadní kapitán vyřadí jednoho z remizujících; ten vyřadí
+  dalšího a tak dál, dokud nezbude jediný. Hráč mimo službu se může vzpoury
+  účastnit a stát se kapitánem.
+
+  ## Zvláštní situace
+
+  - **Odmítnutí rozkazu:** Kormidelník může odmítnout obě karty a skočit přes palubu. Vypadává ze hry a kapitán jmenuje nouzového kormidelníka; plavba se opakuje bez dalšího hlasování.
+  - **Kultovní rituál:** Při Vzestupu kultu otočte kartu rituálu. Konverze tajně převede vybraného hráče do kultu. Hráče, který už podstoupil prohledání kajuty nebo bičování, nelze konvertovat.
+  - **Karta postavy:** Postavu využijete odhalením karty, zpravidla jednou za partii. Případná omezení jsou napsaná přímo na kartě.
+
+  ## Kdo vyhrává
+
+  | Tým | Podmínka vítězství |
+  | --- | --- |
+  | **Námořníci** | Loď dopluje do modré zátoky na východě. |
+  | **Piráti** | Loď dopluje do šarlatového zálivu na západě. |
+  | **Kult** | Loď dopluje ke Krakenovi na severu nebo je vůdce kultu obětován na poli Nakrmte Krakena. Dobrovolný skok kormidelníka se za oběť nepočítá. |
+
+  Vítězí celý tým, včetně jeho vyřazených členů.
 links:
   - type: rules
     title: Česká pravidla (PDF, Old Dawg)

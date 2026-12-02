@@ -1,0 +1,97 @@
+# Parks (Second Edition), Henry Audubon, 2025; české vydání Albi.
+# BGG MCP: https://boardgamegeek.com/boardgame/437306
+# Hráči, věk, délka a weight podle BGG; Albi uvádí délku 45+ minut.
+# Popis ověřen proti českému PDF Albi; jde o samostatnou druhou edici.
+# Ikony v přehledu pocházejí z českých pravidel Albi / Keymaster.
+# Video ověřeno přes stránku Albi a YouTube oEmbed; představení, nikoli celý návod.
+# Čelní český obal: https://www.zatrolene-hry.cz/galerie/17900/main_cz.large.webp?b502a47d578a6912e2cb058dedb86952
+# Převedeno z WebP do JPEG; práva náleží držitelům práv.
+name: Parky – Druhá edice
+bgg: 437306
+zh: parky-druha-edice-17900
+players: "1-5"
+playtime: "30-60"
+age: 10+
+weight: 2.27
+color: "#28465C"
+language: cs
+description: |
+  **Parky – Druhá edice** vás zavedou na výpravu po amerických národních
+  parcích. Každý hráč vede dvojici turistů po stezce, sbírá přírodní
+  zdroje, pořizuje fotografie a navštěvuje parky s cílem získat nejvíce bodů.
+
+  Na stezce se můžete pohybovat jen vpřed, a tak zvažujete, kdy udělat
+  krátkou zastávku a kdy si pospíšit na vzdálenější místo. Nasbírané
+  zdroje využíváte k návštěvám parků, zatímco výbava a čutory vám
+  pomáhají lépe plánovat další cestu.
+
+  Druhá edice přináší nové ilustrace všech 63 amerických národních parků,
+  upravený průběh hry během tří ročních období, volitelný režim s tábořením
+  a sólovou výpravu se správcem parku Teddym. Jde o samostatnou hru,
+  ke které nepotřebujete původní vydání.
+
+  ## Příprava hry
+
+  Náhodně rozložte **8 destiček lokací**. Od druhé lokace střídejte
+  žetony počasí: <img src="images/parky/slunce.svg" width="22" height="22" class="align-middle" alt=""> slunce a
+  <img src="images/parky/voda.svg" width="22" height="22" class="align-middle" alt=""> vodu.
+  Hodem kostkou určete polohu <img src="images/parky/zeton-fotografa.svg" width="22" height="22" class="align-middle" alt=""> **žetonu nadšeného fotografa**.
+  Vyložte jeden bonus pro každé období a připravte nabídku
+  **3 parků, 3 karet výbavy a 3 čutor**.
+
+  Každý hráč postaví dva turisty své barvy na začátek stezky a vezme
+  si desku hráče, náhodnou čutoru, kartu vášně a žeton táboráku.
+  Táborák na začátku hoří jen při hře **4–5 hráčů**.
+
+  ## Tah na stezce
+
+  Posuňte **jednoho ze svých turistů** o libovolný počet polí vpřed
+  a proveďte akci cílové lokace. Na obsazenou lokaci smíte jen po
+  uhašení vlastního <img src="images/parky/taborak.svg" width="22" height="22" class="align-middle" alt=""> **táboráku**. Kdo na místo dorazí první, vezme si
+  případný žeton počasí. V batohu smíte na konci tahu mít nejvýše
+  **12 zdrojů**; <img src="images/parky/zvire.svg" width="22" height="22" class="align-middle" alt=""> zvíře může při placení nahradit libovolný zdroj.
+
+  - **Parky:** Zarezervujte si jeden park, nebo zaplaťte uvedené zdroje a navštivte jeden či více parků z nabídky nebo ze svých rezervací.
+  - <img src="images/parky/fotografie.svg" width="22" height="22" class="align-middle" alt=""> **Fotografie:** Zaplaťte jeden libovolný zdroj za fotografii. S odznakem nadšeného fotografa si můžete jednou za tah za další zdroj pořídit druhou.
+  - <img src="images/parky/cutora.svg" width="22" height="22" class="align-middle" alt=""> **Čutory:** Právě získanou vodu můžete místo uložení do batohu použít k aktivaci celé řady čutory. Každou řadu lze aktivovat jednou za období.
+  - <img src="images/parky/vybava.svg" width="22" height="22" class="align-middle" alt=""> **Výbava:** Kupujete ji za slunce. Její efekty se spouštějí při akcích uvedených na kartě.
+
+  Když zastavíte u žetonu fotografa, získáte také
+  <img src="images/parky/odznak-fotografa.svg" width="22" height="22" class="align-middle" alt=""> **odznak nadšeného fotografa**. Pokud ho má jiný hráč, vezmete si ho od něj.
+  Samotný žeton zůstává na stezce.
+
+  ## Konec stezky a období
+
+  Každý turista si na konci stezky může vybrat jednu akci: **parky,
+  fotografii nebo nákup výbavy**. První hráč u každé akce získá navíc
+  vyobrazenou odměnu. Jakmile na stezce zbývají jen turisté jediného
+  hráče, musí je ve svých zbývajících tazích poslat rovnou do cíle.
+
+  Po příchodu všech turistů vyhodnoťte bonus období. Po jaru a létu
+  vraťte turisty na start, vyprázdněte čutory, zapalte táboráky a znovu
+  připravte stezku. Po podzimu následuje bodování.
+
+  ## Bodování
+
+  Sečtěte body za **navštívené parky**, **fotografie** (1 bod za snímek),
+  podzimní bonus, případný závěrečný bonus karty vášně a 1 bod za držení
+  žetonu prvního turisty. Za nejvíc fotografií jsou navíc 3 body ve dvou
+  hráčích, nebo 4 body pro prvního a 2 pro druhého při hře 3–5 hráčů.
+  Vítězí nejvyšší skóre; při shodě rozhodne počet navštívených parků.
+
+  ## Sólo a táboření
+
+  V sólu Teddy posouvá podle karet dvě dvojice turistů, které obsazují
+  stezku. Cílem je dosáhnout co nejlepšího vlastního skóre; bonus za
+  pořadí ve fotografiích se nepoužívá. Při hře s tábořením lze na
+  lokaci se stanem místo běžné akce využít volné tábořiště.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, Albi)
+    url: https://albi.cz/data/files/products/61553/1789735423-albi-parky_druha-edice-pravidla-hry.pdf
+  - type: video
+    title: Představení druhé edice (CZ, Albi)
+    url: https://www.youtube.com/watch?v=aNGLlyoxQJg
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://albi.cz/parky-druha-edice/

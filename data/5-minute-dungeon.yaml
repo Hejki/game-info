@@ -26,10 +26,10 @@ description: |
   Oficiální časovač je volitelný; stačí i obyčejný časovač,
   který jde snadno pozastavit a znovu spustit.
 links:
-  - type: other
+  - type: ios
     title: Oficiální časovač (App Store, iOS/iPadOS)
     url: https://apps.apple.com/cz/app/five-minute-dungeon-timer/id1157733432
-  - type: other
+  - type: android
     title: Oficiální časovač (Google Play, Android)
     url: https://play.google.com/store/apps/details?id=com.Wiggles3D.FiveMinuteDungeonTimer
   - type: rules

@@ -32,4 +32,34 @@ description: |
   ## Vítězství
 
   Železné bratrstvo vyhraje postavením **tří kováren v okrajových horských oblastech**. Strážci vyhrají, jakmile objeví a dopraví **tři totemy do okrajových lesních oblastí**. Rozhoduje, kdo svůj cíl splní první.
+
+  ## Klíčová slova na kartách
+
+  ### Akce
+
+  | Klíčové slovo | Co udělat |
+  | --- | --- |
+  | **Zaútoč** | Vyberte svůj oddíl a zahajte bitvu s nepřátelskými jednotkami v sousední lokalitě. |
+  | **Postav** | V ovládané oblasti hor otočte žeton základů stranou kovárny nahoru. |
+  | **Spal** | Odhoďte uvedený počet speciálních karet nebo karet vizí z ruky. Speciální kartu nevyhodnocujte, ledaže má vlastní efekt při spálení. Vizi odhoďte lícem dolů a nepřidávejte totem. |
+  | **Objevuj** | Vyložte vizi z ruky lícem nahoru vedle odhazovací hromádky speciálních karet. Nabitý totem přidejte k oddílu Strážců v jím ovládané vnitřní oblasti lesa sousedící s horami z vize. Tuto oblast hor nesmí nikdo ovládat. |
+  | **Dober si** | Doberte uvedený počet speciálních karet nebo vizí z příslušného balíčku. |
+  | **Získej** | Přesuňte uvedený počet krystalů ze společné zásoby mezi své dostupné krystaly. |
+  | **Označ** | Umístěte uvedený počet označovacích kostiček ze zásoby na vyznačená místa. |
+  | **Přesuň** | Přesuňte až uvedený počet vlastních jednotek nebo oddílů do sousedních lokalit stejného typu. Číslo určuje počet jednotek nebo oddílů, ne počet kroků: každý lze v rámci této akce přesunout jen jednou, pokud karta neříká jinak. U jediného vrtáku se počet neuvádí. |
+  | **Naverbuj** | Na uvedené místo přidejte ze zásoby uvedený počet bojovníků, případně golemů, pokud to karta říká. |
+  | **Odeber** | Vraťte uvedený počet bojových jednotek z určeného oddílu nebo lokality do společné zásoby. |
+  | **Vyhodnoť** | Vyberte uvedený počet různých možností z karty a proveďte je v libovolném pořadí. Každou nejvýše jednou. |
+  | **Utrať** | Vraťte uvedený počet dostupných krystalů ze své desky do společné zásoby. |
+  | **Ukradni** | Přesuňte uvedený počet dostupných krystalů ze soupeřovy desky mezi své. Krystaly z Nákladu brát nesmíte. |
+
+  ### Kdy efekt platí
+
+  | Klíčové slovo | Kdy efekt vyhodnotit |
+  | --- | --- |
+  | **Přetrvávající** | Dokud na kartě zůstává alespoň jedna označovací kostička. |
+  | **Vítězství:** | Jen pokud vyhrajete bitvu zahájenou touto kartou. |
+  | **Tento boj:** | Jen v boji zahájeném touto kartou. |
+  | **Každý boj:** | Ve všech bojích, dokud je karta ve hře. |
+  | **Toto kolo:** | Až do nejbližší fáze konce kola, kdy kartu odhodíte. |
 language: cs

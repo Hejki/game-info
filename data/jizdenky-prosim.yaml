@@ -14,4 +14,50 @@ description: |
 
   Body získáváte za položené tratě a propojení měst na tajných jízdenkách.
   Musíte vyvážit sbírání karet s včasným zabráním důležitých úseků mapy.
+
+  ## Příprava hry
+
+  Každý hráč dostane **45 vagonků** své barvy a **4 karty vagonů**.
+  Bodovací žetony dejte na nulu a vedle plánu vyložte **5 karet vagonů**
+  lícem nahoru. Ze **3 počátečních jízdenek** si každý tajně ponechá
+  alespoň **2**; vrácené dejte dospod balíčku.
+
+  **Novější vydání s 33 jízdenkami:** Na začátku rozdejte každému
+  **4 jízdenky** místo tří. Minimum zůstává stejné: ponechat si alespoň dvě.
+
+  ## Tah hráče
+
+  V tahu proveďte právě **jednu** z těchto akcí:
+
+  - **Dobrat karty vagonů:** Vezměte si dvě karty z otevřené nabídky nebo naslepo z balíčku. Otevřenou kartu ihned nahraďte. Otevřenou lokomotivu smíte vzít jen jako první kartu a tím tah končí; lokomotiva dobraná naslepo se počítá jako běžná karta. Pokud jsou v nabídce alespoň tři lokomotivy, vyměňte všech pět karet.
+  - **Obsadit trať:** Odhoďte tolik karet, kolik má volná trať polí, a na každé položte svůj vagonek. Karty musí odpovídat barvě tratě; u šedé tratě si vyberte jednu libovolnou barvu. **Lokomotivy jsou žolíky.** Trať nemusí navazovat na vaši síť.
+  - **Dobrat jízdenky:** Vezměte si až tři karty z balíčku a nechte si alespoň jednu. Ostatní dejte dospod balíčku. Dříve ponechané jízdenky už vrátit nesmíte.
+
+  Z dvojité tratě si jeden hráč nesmí zabrat obě větve. Při hře **2–3 hráčů**
+  je navíc po obsazení jedné větve druhá nedostupná všem.
+
+  ## Bodování a konec hry
+
+  Body za trať přičtěte hned po jejím obsazení:
+
+  | Délka tratě | 1 | 2 | 3 | 4 | 5 | 6 |
+  | --- | :---: | :---: | :---: | :---: | :---: | :---: |
+  | Body | 1 | 2 | 4 | 7 | 10 | 15 |
+
+  Když někomu na konci tahu zbývají **nejvýše 2 vagonky**, všichni
+  včetně něj odehrají ještě **jeden poslední tah**. Pak přičtěte body
+  za jízdenky, jejichž města jste propojili vlastní sítí, a odečtěte
+  body za nesplněné. Nejdelší souvislá trať přináší **10 bodů**;
+  při shodě je dostanou všichni s nejdelší tratí. Jeden vagonek se
+  v téže souvislé trase nesmí započítat dvakrát.
+
+  Vítězí nejvyšší skóre. Při shodě rozhodne počet splněných jízdenek,
+  potom bonus za nejdelší trať.
+links:
+  - type: rules
+    title: Česká pravidla – původní vydání s 30 jízdenkami (PDF, Days of Wonder)
+    url: https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2024/07/722801-T2R-Rules-CS-2019.pdf
+  - type: rules
+    title: Česká pravidla – novější vydání s 33 jízdenkami (PDF, Days of Wonder)
+    url: https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2024/07/722801N_TICKET2RIDEV2_RULES_CS_20250509_WEB.pdf
 language: cs

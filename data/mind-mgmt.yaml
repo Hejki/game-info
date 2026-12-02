@@ -50,10 +50,10 @@ links:
   - type: other
     title: Stránka českého vydavatele
     url: https://foxinthebox.cz/mind-mgmt
-  - type: other
+  - type: ios
     title: MIND MGMT Assistant pro sólo a kooperaci (App Store, iOS/iPadOS)
     url: https://apps.apple.com/cz/app/mind-mgmt-assistant/id1579210331
-  - type: other
+  - type: android
     title: MIND MGMT Assistant pro sólo a kooperaci (Google Play, Android)
     url: https://play.google.com/store/apps/details?id=com.OffthePageGames.MINDMGMTAssistant
 language: cs

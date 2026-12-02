@@ -24,4 +24,53 @@ description: |
 
   Při volbě dílku současně ovlivňujete pořadí dalších hráčů.
   Pozor na příliš mnoho baobabů a sopek, které mohou připravit planetu o body.
+
+  ## Příprava a stavba planety
+
+  Zamíchejte zvlášť čtyři typy dílků: střed planety, oba typy okrajů
+  a postavy. Ve **4 hráčích** odložte z každé hromádky 4 náhodné dílky,
+  ve **2–3 hráčích** odložte 8 a v pěti použijte všechny.
+
+  Každý staví planetu **4 × 4**: čtyři středové dílky, čtyři od každého
+  typu okraje a čtyři postavy v rozích. Dílky nemusí při pokládání
+  navazovat a postavy se mohou opakovat.
+
+  ## Průběh kola
+
+  V prvním kole začíná nejmladší hráč. Vybere jednu hromádku a odkryje
+  tolik dílků, kolik je hráčů. Jeden si vezme a určí, kdo z dosud
+  nevybírajících bude na řadě. Takto pokračujte, dokud každý nezíská
+  jeden dílek. Kdo dostal poslední dílek, zahájí příští kolo.
+
+  **Ve dvou:** Začínající si tajně prohlédne tři dílky z jedné hromádky.
+  Dva nabídne lícem nahoru a jeden lícem dolů. Soupeř vybírá první
+  a smí vzít i skrytý dílek naslepo. Začínající si vezme jeden ze
+  zbývajících a třetí odhodí lícem nahoru. V dalším kole si role vymění.
+
+  ## Baobaby, sopky a konec hry
+
+  Kdykoli přidáte **třetí viditelný baobab**, otočte všechny tři dílky
+  s baobaby lícem dolů. Zůstanou na místě, ale jejich obrázky už se
+  nepočítají. Stejně postupujte při každé další trojici.
+
+  Po **16 kolech** sečtěte body všech čtyř svých postav. Kdo má nejvíc
+  viditelných sopek, odečte si jeden bod za každou svou sopku. Při shodě
+  o nejvíc sopek dostanou postih všichni dotčení. Vítězí nejvyšší skóre;
+  při shodě rozhodne méně sopek, pak je vítězství společné.
+
+  ## Za co bodují postavy
+
+  | Postava | Body |
+  | --- | --- |
+  | **Lovec** | 3 za každý zastoupený druh: lišku, slona, hada a beránka. Barvy beránků zde nerozlišujte. |
+  | **Lampář** | 1 za každou lampu. |
+  | **Byznysmen** | 2, 3 nebo 5 za každého beránka barvy zobrazené na dílku postavy; použijte hodnotu uvedenou na dílku. |
+  | **Zeměpisec** | 1 za každý dílek bez sopky. Otočené dílky se počítají, dílky postav ne. |
+  | **Zahradník** | 7 za každý viditelný baobab. |
+  | **Pijan** | 3 za každý dílek otočený kvůli baobabům. |
+  | **Domýšlivec** | 4 za každého hada. |
+  | **Král** | 14 za právě jednu růži, 7 za právě dvě; jinak 0. |
+  | **Turecký hvězdář** | 1 za každou velkou hvězdu, včetně hvězd na dílcích postav. |
+  | **Hvězdář** | 2 za každý západ slunce. |
+  | **Malý princ** | 3 za každou zastoupenou barvu beránků a 1 za každou bedýnku. |
 language: cs

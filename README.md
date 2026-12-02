@@ -99,6 +99,8 @@ links:
 
 Každý odkaz má `type`, `title` a absolutní HTTP(S) `url`. Typy `rules`, `video`
 a `other` dostanou ikony `journal-bookmark-fill`, `play-btn-fill` a `link-45deg`.
+Pro App Store použij typ `ios` (ikona `apple`), pro Google Play typ `android`
+(ikona `google-play`). Webové aplikace zůstávají pod typem `other`.
 Odkazy se vykreslují bez odrážek a v pořadí z YAML, až za BGG a Zatrolenými hrami.
 Tyto dva hlavní odkazy proto v `links` neopakuj. Kontextové odkazy ke konkrétním
 postavám mohou zůstat přímo v jejich sekcích v `description`, jako u Unmatched

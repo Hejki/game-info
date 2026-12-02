@@ -103,7 +103,7 @@ function fillLinks(game) {
     if (game.zh) links.push({ type: 'zh', title: 'Zatrolené hry', url: `https://www.zatrolene-hry.cz/spolecenska-hra/${game.zh}` })
     links.push(...(game.links || []))
 
-    const icons = { video: 'play-btn-fill', rules: 'journal-bookmark-fill' }
+    const icons = { video: 'play-btn-fill', rules: 'journal-bookmark-fill', ios: 'apple', android: 'google-play' }
     const favicons = {
         bgg: 'https://cf.geekdo-static.com/icons/favicon2.ico',
         zh: 'https://www.zatrolene-hry.cz/graphics/favicon.cz.svg',

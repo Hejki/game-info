@@ -2,7 +2,7 @@
 # Parametry a obtížnost: BGG MCP, ověřeno 2026-11-06:
 # https://boardgamegeek.com/boardgame/453526
 # Popis, parametry české edice a video: https://mindok.cz/hra/mas-pet/
-# České PDF nebylo nalezeno; soubor Rules na ZH je anglický, proto není připojen.
+# Veřejné české PDF nebylo nalezeno; odkaz vede na anglická pravidla Blue Orange.
 # Čelní český obal: https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2026/02/25103836/Mas-pet-titulka01.jpg
 # Práva k obrázku náleží držitelům práv.
 name: Máš pět?
@@ -27,6 +27,9 @@ description: |
   Jakmile jste si jistí, oznámíte všech pět čísel. Správný odhad
   znamená okamžité vítězství, chyba vás však vyřadí z boje o výhru.
 links:
+  - type: rules
+    title: Anglická pravidla (PDF, Blue Orange)
+    url: https://blueorangegames.eu/wp-content/uploads/2026/02/GOT-FIVE_RULES-UK.pdf
   - type: video
     title: Představení hry a obsahu krabice (CZ, Hry MINDOK)
     url: https://www.youtube.com/watch?v=v3xD2qXE2-M

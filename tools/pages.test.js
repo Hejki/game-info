@@ -568,6 +568,8 @@ test('game links render BGG and ZH first, then typed links with icons and safe l
             { type: 'video', title: 'Ukázková partie (EN)', url: 'https://www.youtube.com/watch?v=test' },
             { type: 'rules', title: 'Pravidla', url: 'https://example.org/rules.pdf' },
             { type: 'other', title: '<b>Vydavatel & zdroj</b>', url: 'https://example.org/game' },
+            { type: 'ios', title: 'App Store', url: 'https://apps.apple.com/cz/app/example/id123' },
+            { type: 'android', title: 'Google Play', url: 'https://play.google.com/store/apps/details?id=com.example.game' },
         ],
     }
     const app = page('https://bg.hejki.org/game.html?id=test', async () => ({ ok: true, json: async () => game }))
@@ -576,7 +578,7 @@ test('game links render BGG and ZH first, then typed links with icons and safe l
     assert.ok(list.className.includes('list-unstyled'))
     const anchors = list.children.map(item => item.children[0])
     assert.deepEqual(anchors.map(anchor => anchor.children[1].textContent), [
-        'BGG', 'Zatrolené hry', 'Ukázková partie (EN)', 'Pravidla', '<b>Vydavatel & zdroj</b>',
+        'BGG', 'Zatrolené hry', 'Ukázková partie (EN)', 'Pravidla', '<b>Vydavatel & zdroj</b>', 'App Store', 'Google Play',
     ])
     assert.equal(anchors[0].href, 'https://boardgamegeek.com/boardgame/424774')
     assert.equal(anchors[1].href, 'https://www.zatrolene-hry.cz/spolecenska-hra/dorfromantik-sakura-16621')
@@ -586,6 +588,8 @@ test('game links render BGG and ZH first, then typed links with icons and safe l
     assert.equal(anchors[2].children[0].className, 'bi bi-play-btn-fill')
     assert.equal(anchors[3].children[0].className, 'bi bi-journal-bookmark-fill')
     assert.equal(anchors[4].children[0].className, 'bi bi-link-45deg')
+    assert.equal(anchors[5].children[0].className, 'bi bi-apple')
+    assert.equal(anchors[6].children[0].className, 'bi bi-google-play')
     assert.equal(anchors[2].children[0]['aria-hidden'], 'true')
     for (const anchor of anchors) {
         assert.equal(anchor.target, '_blank')
@@ -622,11 +626,14 @@ test('catalogue links follow the documented schema', async () => {
         if (game.links === undefined) continue
         assert.ok(Array.isArray(game.links), file)
         for (const link of game.links) {
-            assert.ok(['rules', 'video', 'other'].includes(link.type), file)
+            assert.ok(['rules', 'video', 'ios', 'android', 'other'].includes(link.type), file)
             assert.equal(typeof link.title, 'string', file)
             assert.ok(link.title.trim(), file)
             assert.equal(typeof link.url, 'string', file)
-            assert.ok(['http:', 'https:'].includes(new URL(link.url).protocol), file)
+            const url = new URL(link.url)
+            assert.ok(['http:', 'https:'].includes(url.protocol), file)
+            if (url.hostname === 'apps.apple.com') assert.equal(link.type, 'ios', file)
+            if (url.hostname === 'play.google.com') assert.equal(link.type, 'android', file)
         }
     }
 })

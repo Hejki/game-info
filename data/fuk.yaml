@@ -19,8 +19,17 @@ description: |
   resp. ztrácejí body za karty určitých barev. Cílem hráčů je jako první získat určený počet bodů.
 
   ### Příprava hry:
-  Každý hráč obdrží (v závislosti na jejich počtu) 5 či 6 karet, další čtyři se vyloží z do řady uprostřed stolu.
-  Zbylé karty tvoří odkládací balíček. Hráči se dohodnou na cílovém počtu bodů. (15, 30 nebo 70)
+
+  | Počet hráčů | Barvy v balíčku | Karet do ruky na hráče |
+  | --- | --- | :---: |
+  | 2 | Vyřaďte 2 celé barvy (zbývá 30 karet). | 6 |
+  | 3 | Vyřaďte 1 celou barvu (zbývá 40 karet). | 6 |
+  | 4 | Použijte všech 5 barev (50 karet). | 6 |
+  | 5–6 | Použijte všech 5 barev (50 karet). | 5 |
+
+  Karty zamíchejte a rozdejte podle tabulky. Další **4 karty** vyložte lícem nahoru
+  do řady uprostřed stolu. Zbylé karty tvoří dobírací balíček. Dohodněte se
+  na cílovém počtu bodů (například 15, 30 nebo 70).
   
   ### Průběh hry:
   Hra trvá po několik kol, v nichž se hráči střídají v tazích. V každém z nich hráči vynesou jednu kartu z ruky.

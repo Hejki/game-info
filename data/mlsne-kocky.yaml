@@ -14,4 +14,8 @@ description: |
 
   Sbíráte sady různých druhů ryb a snažíte se odhadnout,
   které dobroty nechají soupeři bez povšimnutí.
+links:
+  - type: rules
+    title: Anglická pravidla (PDF, HeidelBÄR Games)
+    url: https://www.heidelbaer.de/HeidelBAER%20Games/Fish%20und%20Katz/Fish%20-%20Katz%20Rules_ENG_v20-fuer-RP_low.pdf
 language: cs

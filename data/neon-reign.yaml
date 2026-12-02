@@ -1,4 +1,5 @@
 # Kopie: EN. Obtížnost: BGG export collection-2.csv (2026-10-17), nikoli živé API.
+# Ikonografie: pravidla Neon Knight Games / Chip Theory Games, str. 4–5.
 name: Neon Reign
 bgg: 417106
 players: "1-2"
@@ -26,6 +27,36 @@ description: |
   efekty a nakonec poškození z tlačítek. Jakmile hrdina nasbírá svůj
   předepsaný počet hvězd, jeho **Star Power** se spustí automaticky
   a soupeř ji nemůže zablokovat.
+
+  ## Ikonografie
+
+  Symboly v levém horním rohu karty určují, **kdy ji smíte zahrát**.
+
+  | Symbol | Význam |
+  | --- | --- |
+  | <img src="images/neon-reign/utok.png" width="32" height="32" class="rounded align-middle" alt=""> **Attack** | Pouze při útoku ve vlastním tahu. |
+  | <img src="images/neon-reign/obrana.png" width="32" height="32" class="rounded align-middle" alt=""> **Defend** | Pouze při obraně proti soupeřovu útoku. |
+  | <img src="images/neon-reign/utok-i-obrana.png" width="48" height="27" class="rounded align-middle" alt=""> **Oba symboly** | Kartu lze zahrát při útoku i při obraně. |
+
+  ### Účinky na kartách
+
+  | Symbol | Význam |
+  | --- | --- |
+  | <img src="images/neon-reign/poskozeni.png" width="32" height="32" class="rounded align-middle" alt=""> **Damage – poškození** | Udělte tolik poškození, kolik udává číslo uvnitř symbolu. |
+  | <img src="images/neon-reign/stit.png" width="32" height="32" class="rounded align-middle" alt=""> **Shield – štít** | Získejte jeden žeton štítu, nejvýše čtyři celkem. Každý utracený štít zabrání 1 poškození, ale ne poškození ze Star Power. |
+  | <img src="images/neon-reign/leceni.png" width="32" height="32" class="rounded align-middle" alt=""> **Heart – léčení** | Obnovte 1 život za každé srdce, nejvýše do počáteční hodnoty. |
+  | <img src="images/neon-reign/hvezda.png" width="32" height="32" class="rounded align-middle" alt=""> **Star – hvězda** | Přidejte jeden žeton hvězdy na kartu hrdiny. Po dosažení prahu hrdiny odhoďte potřebné hvězdy a ihned vyhodnoťte Star Power. |
+  | <img src="images/neon-reign/dobrani.png" width="32" height="32" class="rounded align-middle" alt=""> **Draw Card – dobrání** | Doberte vrchní kartu svého balíčku. |
+  | <img src="images/neon-reign/strike.png" width="32" height="32" class="rounded align-middle" alt=""> **Strike – odhození** | Soupeř odhodí vrchní kartu svého balíčku, nikoli kartu z ruky. |
+  | <img src="images/neon-reign/throw-recycle.png" width="32" height="32" class="rounded align-middle" alt=""> **Throw Recycle** | Vraťte si jednu kartu Throw ze své odhazovací hromádky do ruky. |
+
+  ### Obranné protiakce
+
+  | Symbol | Význam |
+  | --- | --- |
+  | <img src="images/neon-reign/block.png" width="32" height="32" class="rounded align-middle" alt=""> **BL – Block** | Odstraňte jednu soupeřovu zahranou kartu tlačítka. |
+  | <img src="images/neon-reign/throw.png" width="32" height="32" class="rounded align-middle" alt=""> **TH – Throw** | Odstraňte jednu soupeřovu zahranou kartu joysticku. |
+  | <img src="images/neon-reign/combo-breaker.png" width="32" height="32" class="rounded align-middle" alt=""> **CB – Combo Breaker** | Zrušte bonusy ze všech univerzálních komb útoku. Můžete zahrát jedno tlačítko jako protiútok; nepočítá se do limitu dvou obranných karet. |
 
   ## Konec duelu a sólo
 

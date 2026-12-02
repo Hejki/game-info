@@ -40,10 +40,10 @@ links:
   - type: video
     title: Představení českého vydání (CZ, Old Dawg)
     url: https://www.youtube.com/watch?v=lP_7lrhIg74
-  - type: other
+  - type: android
     title: Aplikace pro Android (Google Play)
     url: https://play.google.com/store/apps/details?id=com.restorationgames.returntodarktower
-  - type: other
+  - type: ios
     title: Aplikace pro iOS a iPadOS (App Store)
     url: https://apps.apple.com/us/app/return-to-dark-tower/id1570832677
   - type: other

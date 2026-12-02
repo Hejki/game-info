@@ -8,6 +8,9 @@ playtime: "60"
 weight: 2.13
 color: "#1F1920"
 links:
+  - type: rules
+    title: Česká pravidla – Pohrdova pevnost (PDF, Old Dawg)
+    url: https://www.old-dawg.cz/user/related_files/rodozar-pohrdova-pevnost-pravidla-cz-web-1.pdf
   - type: other
     title: Stránka českého vydavatele
     url: https://www.old-dawg.cz/rodozar-pohrdova-pevnost/
@@ -19,4 +22,22 @@ description: |
   Sada představuje barda Feyna a orčí taktičku Naz.
   Musíte hospodařit se společným zdravím i kartami v rukách;
   propojením s další sadou Rodozáře lze hrát až ve čtyřech.
+  ## Ikonografie
+
+  <img src="images/rodozar/odmena.svg" width="24" height="24" alt=""> **Pohár** označuje odměnu, <img src="images/rodozar/postih.svg" width="24" height="24" alt=""> **lebka** postih. **X** je počet uvedený u symbolu.
+
+  | Symbol | Význam |
+  | --- | --- |
+  | <img src="images/rodozar/sestup.svg" width="34" height="24" alt=""> **Sestup níže** | Odhoďte X vrchních karet Studny. |
+  | <img src="images/rodozar/ustup.svg" width="34" height="24" alt=""> **Ústup výše** | Vraťte X karet z odhazovací hromádky Studny dospod jejího dobíracího balíčku. |
+  | <img src="images/rodozar/dobrani.svg" width="34" height="24" alt=""> **Dobrání** | Doberte X karet z balíčku dovedností svého Hledače. |
+  | <img src="images/rodozar/odhozeni.svg" width="34" height="24" alt=""> **Odhození** | Odhoďte X karet podle svého výběru z ruky. Máte-li jich méně, odhoďte všechny. |
+  | <img src="images/rodozar/zdravi.svg" width="34" height="24" alt=""> **Zdraví** | Získejte X bodů zdraví, nejvýše do počáteční hodnoty. |
+  | <img src="images/rodozar/zraneni.svg" width="34" height="24" alt=""> **Zranění** | Ztraťte X bodů zdraví. Při poklesu na nulu nebo níž ihned prohráváte. |
+  | <img src="images/rodozar/zbaveni-vycerpani.svg" width="34" height="24" alt=""> **Zbavení se Vyčerpání** | Vyberte jednu kartu Vyčerpání ve hře a zamíchejte ji zpět do balíčku Vyčerpání. |
+  | <img src="images/rodozar/vycerpani.svg" width="34" height="24" alt=""> **Vyčerpání** | Doberte X karet z balíčku Vyčerpání a vyložte je do hry. |
+  | <img src="images/rodozar/lucerna.svg" width="24" height="24" alt=""> **Nabití lucerny** | Otočte kartu své lucerny lícem vzhůru. |
+  | <img src="images/rodozar/specialni.svg" width="24" height="24" alt=""> **Speciální efekt** | Odměnu nebo postih určuje text karty výzvy. |
+  | <img src="images/rodozar/hledaci.svg" width="34" height="24" alt=""> **Efekty Hledačů** | Značky mohou spustit schopnosti uvedené na kartách dovedností nebo postavy. |
+  | <img src="images/rodozar/svetlo-temnota.svg" width="34" height="24" alt=""> **Světlo a Temnota** | Tyto výsledky na kostce mohou spustit příslušné efekty. |
 language: cs

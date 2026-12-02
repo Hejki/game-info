@@ -15,10 +15,10 @@ description: |
   Aplikace odkrývá mapu a vyhodnocuje události i chování nepřátel.
   Společně musíte odhalit podstatu záhady a splnit cíl scénáře.
 links:
-  - type: other
+  - type: ios
     title: Aplikace Mansions of Madness (App Store, iOS/iPadOS)
     url: https://apps.apple.com/cz/app/mansions-of-madness/id1120754903
-  - type: other
+  - type: android
     title: Aplikace Mansions of Madness (Google Play, Android)
     url: https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom
 language: cs

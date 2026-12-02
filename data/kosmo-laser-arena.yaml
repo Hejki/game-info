@@ -11,10 +11,10 @@ links:
   - type: rules
     title: Česká pravidla (PDF, Dino)
     url: https://www.mojedino.cz/cdn/shop/files/631526_Kosmo-laser-arena-Navod-CS.pdf?v=5243972899964330495
-  - type: other
+  - type: ios
     title: "Light Speed: Arena – App Store (iPhone a iPad)"
     url: https://apps.apple.com/cz/app/light-speed-arena/id6475763980
-  - type: other
+  - type: android
     title: "Light Speed: Arena – Google Play (Android)"
     url: https://play.google.com/store/apps/details?id=com.Tablescope.LightSpeedArena
 description: |

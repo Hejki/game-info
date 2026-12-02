@@ -14,4 +14,11 @@ description: |
 
   Kostky rozhodují o výsledcích střetů, ale volba cesty a hospodaření
   se zdroji určují, zda se dostanete až k cíli v hlubinách.
+links:
+  - type: rules
+    title: Česká pravidla (Albi, Zatrolené hry)
+    url: https://www.zatrolene-hry.cz/spolecenska-hra/mini-rogue-9167/k-stazeni/pravidla-albi-cz-14880/
+  - type: rules
+    title: Anglická pravidla základní hry (PDF, Nuts! Publishing)
+    url: https://www.nutspublishing.com/eshop/doc/minirogue/Mini-Rogue-EN-Base-Game-Rules.pdf
 language: cs

@@ -2,6 +2,7 @@
 # BGG MCP, obtížnost a identita ověřeny 2026-11-09:
 # https://boardgamegeek.com/boardgame/420498
 # Popis, české PDF a videa: https://www.rexhry.cz/produkt/nezastavitelni
+# Ikonografie a klíčová slova: česká pravidla REXhry / Renegade Game Studios, str. 16–19.
 # Věk 14+ a doba 45-75 minut podle českého PDF; web vydavatele má 13+,
 # BGG uvádí 14+ a 30-90 minut. Přednost mají pravidla českého vydání.
 # Čelní český obal: https://www.zatrolene-hry.cz/galerie/18307/main_cz.large.webp?77f2d2c948bcba52cfc4c411f4b9c92b
@@ -41,6 +42,63 @@ description: |
   ## Konec hry
 
   Vyhráváte porážkou zvoleného bosse. Pokud kterémukoli hráči dojde zdraví nebo ukazatel ohrožení dosáhne konce, prohráváte.
+
+  ## Ikonografie
+
+  ### Základní efekty
+
+  | Symbol | Význam |
+  | --- | --- |
+  | <img src="images/nezastavitelni/poskozeni.svg" width="32" height="32" alt=""> | **Poškození:** Udělte X poškození jedné aktivní hrozbě nebo hrozbě na vrchu balíčku. Poškození z jednoho symbolu nelze rozdělit. |
+  | <img src="images/nezastavitelni/kredity.svg" width="32" height="32" alt=""> | **Kredity:** Získejte X kreditů. |
+  | <img src="images/nezastavitelni/akcni-body.svg" width="32" height="32" alt=""> | **Akční body:** Získejte X akčních bodů, nejvýše do 6. |
+  | <img src="images/nezastavitelni/zdravi.svg" width="32" height="32" alt=""> | **Zdraví:** Získejte X zdraví, nejvýše do 10. |
+  | <img src="images/nezastavitelni/zbroj.svg" width="32" height="32" alt=""> | **Zbroj:** Získejte X zbroje, nejvýše do 10. |
+  | <img src="images/nezastavitelni/vycvik.svg" width="32" height="32" alt=""> | **Výcvik:** Posuňte malý žeton úrovně o 1 vpřed, nejvýše na úroveň 6. |
+  | <img src="images/nezastavitelni/vyrazeni.svg" width="32" height="32" alt=""> | **Vyřazení:** Vraťte jednu vlastní kartu z ruky, odkládací hromádky nebo ze hry do krabice. |
+  | <img src="images/nezastavitelni/uroven.svg" width="60" height="24" alt=""> | **Úroveň X+:** Efekt platí, jen pokud je váš **velký** žeton úrovně alespoň na úrovni X. |
+
+  ### Hrozby a bossové
+
+  | Symbol | Význam |
+  | --- | --- |
+  | <img src="images/nezastavitelni/utok.png" width="32" height="32" alt=""> | **Útok hrozby:** Kolik poškození vám aktivní hrozba udělí ve fázi hrozby. |
+  | <img src="images/nezastavitelni/obrana.png" width="32" height="32" alt=""> | **Obrana hrozby:** Přičítá se k útoku při výpočtu zdraví hrozby: **zdraví = útok + obrana**. |
+  | <img src="images/nezastavitelni/ohrozeni.png" width="58" height="32" alt=""> | **Úroveň ohrožení:** Za hodnotu dosaďte číslo na aktuálním políčku ukazatele ohrožení. |
+  | <img src="images/nezastavitelni/poskozeni-bosse.svg" width="32" height="32" alt=""> | **Poškození bosse:** Jak ho udělit, určuje deska nebo karta konkrétního bosse. |
+  | <img src="images/nezastavitelni/vyrazeni-boss.png" width="32" height="32" alt=""> | **Vyřazení na stupnici:** Při dosažení políčka můžete zaplatit 1 kredit a vyřadit vlastní kartu. |
+  | <img src="images/nezastavitelni/obnova-nabidky.png" width="32" height="32" alt=""> | **Obnovení nabídky:** Při dosažení políčka můžete dát libovolný počet vylepšení z nabídky dospod balíčku a doplnit ji. |
+  | <img src="images/nezastavitelni/normalni.png" width="25" height="25" alt=""> <img src="images/nezastavitelni/tezka.png" width="25" height="25" alt=""> <img src="images/nezastavitelni/expertni.png" width="25" height="25" alt=""> | **Obtížnost:** Na normální obtížnost přeskakujte zeleně orámovaná políčka, na těžkou žlutá, na expertní červená. |
+  | <img src="images/nezastavitelni/max-ohrozeni.png" width="32" height="32" alt=""> | **Maximální ohrožení:** Jakmile sem ukazatel dojde, prohráváte. |
+
+  ## Klíčová slova frakcí
+
+  Počítejte své karty **v ruce i ve hře**, ne na odkládací hromádce.
+
+  | Klíčové slovo | Jak se vyhodnotí |
+  | --- | --- |
+  | **Sjednocení** | X je počet **různých frakcí**, které mezi těmito kartami máte. Započítejte i frakci karty s efektem. |
+  | **Smlouvání** | Volitelný efekt stojí X kreditů. Za každou vlastní kartu stejné frakce v ruce nebo ve hře, včetně karty s efektem, odečtěte 1 kredit. Cena neklesne pod nulu. |
+  | **Soustředění** | X je počet vlastních karet **stejné frakce** v ruce nebo ve hře, včetně karty s efektem. |
+  | **Spiknutí** | Efekt platí, jen když máte v ruce nebo ve hře alespoň **jednu další kartu stejné frakce**. Více karet účinek nezesiluje. |
+
+  Vylepšení nepřidá frakci kartě, která žádnou nemá. Pokud jí však
+  přidá klíčové slovo, Sjednocení počítá ostatní karty a Smlouvání
+  lze zaplatit bez slevy. Soustředění ani Spiknutí se nevyhodnotí.
+
+  ## Klíčová slova hrozeb
+
+  | Klíčové slovo | Jak se vyhodnotí |
+  | --- | --- |
+  | **Hrůza** | Když hrozbu zacílíte efektem poškození, ztratíte 1 akční bod. Nemáte-li žádný, efekt přesto proběhne. |
+  | **Rychlost** | Hrozba se nepočítá do limitu tří aktivních hrozeb. Při doplňování pokračujte, dokud nejsou na bojišti tři hrozby bez Rychlosti a vrchní hrozba na balíčku také není Rychlá. |
+  | **Šílenství X** | Kdykoli se hrozba odhalí, udělí sama sobě 2 poškození, pokud máte nejvýše X zdraví. |
+  | **Výsměch** | Pokud je na bojišti nebo na vrchu balíčku hrozba s Výsměchem, efekty poškození musíte cílit na hrozby s Výsměchem, pokud efekt neříká jinak. |
+  | **Vztek** | Ve fázi hrozby za každý Vztek na bojišti odložte jednoho svého spojence ze hry. Může být připravený i vyčerpaný. Vztek na balíčku se nespouští. |
+
+  Pokud je na jedné kartě klíčové slovo vícekrát, **Hrůza, Šílenství
+  a Vztek** se vyhodnotí za každý výskyt. Další **Rychlost či Výsměch**
+  nic nemění.
 links:
   - type: rules
     title: Česká pravidla (PDF, REXhry)

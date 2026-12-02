@@ -2,6 +2,7 @@
 # BGG obtížnost z indexované stránky, ověřeno 2026-10-17 (bez MCP, HTTP 403):
 # https://boardgamegeek.com/boardgame/447379/carnival-of-sins/ratings
 # Dynamická obtížnost není živý údaj z API. Obrázek Old Dawg, práva náleží držitelům práv.
+# Ikonografie efektů je převzatá z českých pravidel (Old Dawg / Tranjis Games, str. 5–6 a 8).
 name: Karneval hříchů
 bgg: 447379
 zh: karneval-hrichu-19461
@@ -30,6 +31,28 @@ description: |
   1. Držitel karty ďábla hodí všemi kostkami. Po hodu s nimi nehýbejte. Každý tajně vybere jeden dosud nepoužitý hřích.
   2. Od hráče s ďáblem postupně odhalujte karty a vyhodnocujte jejich efekty. Získané černé kostky pokládejte na zahranou kartu beze změny hodnoty.
   3. Zapište součet získaných kostek a případné body z efektu. Každý s nejnižším součtem si přidá hodnotu bílé kostky. Pokud nebyla zahrána Pýcha, ďábla pro další kolo dostane hráč s nejnižším skóre po tomto přídavku; při shodě rozhoduje pozdější odhalení.
+
+  ## Efekty sedmi hříchů
+
+  Efekty se vyhodnocují při odhalení, **jen Pýcha čeká na konec kola**.
+  Kartami si berete pouze černé kostky. Bílá kostka zůstává na stole
+  a slouží k bodování; na desetistěnné kostce znamená **0 hodnotu 10**.
+
+  | Karta a její symbol | Efekt |
+  | --- | --- |
+  | <img src="images/karneval-hrichu/chamtivost.svg" width="100" height="28" alt=""> **Chamtivost** | Vezměte si ze stolu **dvě kostky stejné hodnoty**. Pokud žádná taková dvojice nezbývá, neberete nic. |
+  | <img src="images/karneval-hrichu/obzerstvi.svg" width="100" height="28" alt=""> **Obžerství** | Vezměte si ze stolu **kostku s nejvyšší hodnotou**. Při shodě si jednu z nejvyšších vyberte. |
+  | <img src="images/karneval-hrichu/zavist.svg" width="100" height="28" alt=""> **Závist** | Získejte **stejný počet bodů jako hráč s kartou ďábla**. Jeho kostky si neberete. |
+  | <img src="images/karneval-hrichu/chtic.svg" width="100" height="28" alt=""> **Chtíč** | Vezměte si **jednu lichou a jednu sudou kostku**. Nejméně jedna musí být ze stolu; druhou smíte vzít i z karty jiného hráče. Bez platné dvojice neberete nic. |
+  | <img src="images/karneval-hrichu/pycha.svg" width="100" height="28" alt=""> **Pýcha** | **Na konci kola** si vezměte všechny zbývající černé kostky ze stolu a kartu ďábla pro příští kolo. Pokud Pýchu zahrálo víc hráčů, berou si kostky střídavě po jedné, počínaje tím, kdo Pýchu odhalil první. Ďábla dostane ten, kdo ji odhalil poslední, i když už žádná kostka nezbývá. |
+  | <img src="images/karneval-hrichu/lenost.svg" width="100" height="28" alt=""> **Lenost** | Vezměte si volnou černou kostku, která fyzicky leží **nejblíž k vám**. Kostky na kartách jiných hráčů neberete. |
+  | <img src="images/karneval-hrichu/hnev.svg" width="100" height="28" alt=""> **Hněv** | **Přehoďte jednu černou kostku** ze stolu nebo z karty jiného hráče. Kostku ze stolu nechte tam, kde dopadla; uzamčenou vraťte na původní kartu s novou hodnotou. Smíte přitom zasáhnout další kostky. Zasažené uzamčené kostky vraťte na jejich karty s novými hodnotami. Za každou kostku shozenou ze stolu si odečtěte její hodnotu a pak ji opatrně přehoďte. Na Hněv žádnou kostku neuzamykáte. |
+
+  ### Základní symboly
+
+  - <img src="images/karneval-hrichu/kostka.svg" width="38" height="28" class="align-middle" alt=""> **Čtverec** — libovolná černá kostka na stole, bez ohledu na tvar.
+  - <img src="images/karneval-hrichu/hrac.svg" width="38" height="28" class="align-middle" alt=""> **Maskovaná postava** — hráč, který hřích zahrál.
+  - <img src="images/karneval-hrichu/dabel.svg" width="38" height="28" class="align-middle" alt=""> **Šaškovská hlava** — karta ďábla.
 
   ## Konec hry
 

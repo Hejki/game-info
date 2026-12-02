@@ -36,6 +36,7 @@ Preferovaný zdroj je [kkjdaniel/bgg-mcp](https://github.com/kkjdaniel/bgg-mcp):
    z dostupných nástrojů, nevymýšlej je. Je-li zadáno ID/URL, začni detailem.
 3. Zapiš skutečné ID, rozsah hráčů, délku jedné partie, věk a complexity/weight.
    Obtížnost `weight` (1–5) není uživatelské hodnocení hry (1–10).
+   Hodnotu `weight` zaokrouhluj nejvýše na dvě desetinná místa (např. 2.2742 → 2.27).
 4. Pokud MCP není dostupné nebo autentizace selže, řekni to. Bez výslovného
    zadání neměň konfiguraci klienta, neinstaluj server a nevyžaduj hesla.
    Zdejší `opencode.json` je připravené pro `BGG_API_KEY`; server je do získání
@@ -108,7 +109,7 @@ uživatelskou práci a nemaž ostatní hry.
 | `weight` | Číslo 1–5 s desetinnou tečkou, ideálně z BGG. |
 | `color` | Citovaný hex `"#235C48"`; zvol tmavší tón obrázku kvůli bílému nadpisu. |
 | `description` | `|` blok vlastního stručného českého Markdownu. |
-| `links` | Volitelný seznam objektů `type`, `title`, `url`; typ `rules`, `video` nebo `other`. |
+| `links` | Volitelný seznam objektů `type`, `title`, `url`; typ `rules`, `video`, `ios` (App Store), `android` (Google Play) nebo `other`. |
 | `tools` | Pouze odkazy na skutečné existující nástroje; jinak vynech. |
 
 - Napiš původní shrnutí: o čem hra je, co hráči dělají a jaký mají cíl.
@@ -120,7 +121,7 @@ uživatelskou práci a nemaž ostatní hry.
   odemykaný obsah kampaně. Pravidlový tahák přidávej jen na zadání a ze zdrojů.
 - Pravidla, videa a zdroj popisu patří do strukturovaného seznamu `links`
   mimo `description`, jako v `data/pilgrims.yaml`. Každý odkaz musí mít `type`
-  (`rules`, `video`, `other`), srozumitelný `title` a absolutní HTTP(S) `url`.
+  (`rules`, `video`, `ios`, `android`, `other`), srozumitelný `title` a absolutní HTTP(S) `url`.
   V názvu videa rozliš jazyk a návod/představení/recenzi/ukázkovou partii.
   BGG a ZH odkazy frontend vytvoří z identifikátorů automaticky jako první dva;
   do `links` je neduplikuj. Ostatní odkazy zůstanou v pořadí z YAML. Dodatečnou
