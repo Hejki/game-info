@@ -1,0 +1,43 @@
+# Carl v. Linné (2026), Michal Peichl; české vydání MINDOK, v obchodě jako Carl Linné.
+# BGG MCP ověřeno 2026-12-02: https://boardgamegeek.com/boardgame/462012
+# Hráči, délka a zaokrouhlená obtížnost podle BGG.
+# Věk 13+ podle českého obalu a MINDOKu; BGG uvádí 12+.
+# MINDOK uvádí 120 minut, český obal 30 minut na hráče; ponechán rozsah BGG 60-120.
+# Popis ověřen proti českému PDF; český videonávod nenalezen.
+# Video: představení MINDOKu ověřené přes YouTube oEmbed, nikoli celý návod.
+# Čelní český obal: https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2026/05/19131656/Carl-Linne-titulka01.webp
+# Převedeno z WebP do JPEG; práva náleží držitelům práv.
+name: Carl v. Linné
+bgg: 462012
+zh: carl-linne-19923
+players: "1-4"
+playtime: "60-120"
+age: 13+
+weight: 3.88
+color: "#574B30"
+language: cs
+description: |
+  **Carl v. Linné** vás přenese mezi přírodovědce 18. století.
+  Na výpravách sbíráte vzorky rostlin a živočichů, zkoumáte je
+  ve studovně a vydáváte odborné knihy, které vám přinášejí
+  vědecký věhlas.
+
+  Sílu akcí určujete vkládáním čoček do brýlí, lupy a mikroskopu.
+  Silnější použití čočky však ovlivní její dostupnost v dalším kole,
+  takže nestačí naplánovat jen okamžitý zisk. Vedle objevování
+  a výzkumu pěstujete botanickou zahradu, dopisujete si s vědeckými
+  institucemi a vysíláte spolupracovníky na zámořské plavby.
+
+  Během pěti kol propojujete objevy, publikace a výpravy do výnosných
+  kombinací. Vyhrává badatel s nejvíce body. Součástí hry je také
+  varianta s rozdílnými schopnostmi historických postav a sólový režim.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, MINDOK)
+    url: https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2026/10/20092849/Carl-von-Linne-pravidla-web.pdf
+  - type: video
+    title: Představení hry (CZ, MINDOK)
+    url: https://www.youtube.com/watch?v=XefAdt6NPKU
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://mindok.cz/hra/carl-linee/

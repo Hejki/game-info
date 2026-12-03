@@ -1,0 +1,45 @@
+# Galileo Galilei (2024), Tomáš Holek; české vydání REXhry.
+# BGG MCP ověřeno 2026-12-02: https://boardgamegeek.com/boardgame/393333
+# Parametry a zaokrouhlená obtížnost podle BGG; popis podle českého PDF REXher.
+# Videa ověřena přes stránku REXher a YouTube oEmbed; návod Nithrania je slovensky.
+# Čelní český obal: https://www.zatrolene-hry.cz/galerie/15945/main_cz.large.webp?01c3aa83f87c09b1d9ed7445a830804e
+# Převedeno z WebP do JPEG; práva náleží držitelům práv.
+name: Galileo Galilei
+bgg: 393333
+zh: galileo-galilei-15945
+players: "1-4"
+playtime: "50-100"
+age: 12+
+weight: 3.03
+color: "#63432D"
+language: cs
+description: |
+  **Galileo Galilei** je strategická hra o astronomech na přelomu
+  16. a 17. století. Pozorujete planety a souhvězdí, zdokonalujete
+  své dalekohledy a rozvíjíte vědecké poznání, ale zároveň musíte
+  zvládat nebezpečnou pozornost inkvizice.
+
+  Otáčením dalekohledu na vlastní desce vybíráte akce a postupně
+  je vylepšujete. Získané barevné kostky používáte k pozorování
+  vesmírných objektů, jejichž karty přidáváte do své knihovny.
+  Sledujete také komety a přednášíte na univerzitách.
+
+  O vítězství rozhodne nejvyšší bodový zisk za vaše objevy a další
+  vědecké úspěchy. Hra nabízí různé schopnosti astronomů i sólovou
+  výzvu proti Tychovi.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, REXhry)
+    url: https://www.rexhry.cz/storage/instructions/01KP5BCEC4HB38BVZC4FC8YRMP.pdf
+  - type: video
+    title: Videonávod (SK, Nithrania)
+    url: https://www.youtube.com/watch?v=iO5Sabxka7g
+  - type: video
+    title: Představení hry (CZ, Planeta Her)
+    url: https://www.youtube.com/watch?v=mV8AKY9OIIg
+  - type: video
+    title: Ukázková partie (CZ, Planeta Her)
+    url: https://www.youtube.com/watch?v=kjbmNsNrAAA
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.rexhry.cz/produkt/galileo-galilei
