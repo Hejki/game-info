@@ -1,0 +1,50 @@
+# Tinderblox (2020), Rob Sparks; české vydání REXhry.
+# BGG MCP ověřeno 2026-11-21: https://boardgamegeek.com/boardgame/295192
+# Parametry 2-6, 6+, 3-15 minut podle českého PDF; starší čelní obal uvádí 3-6.
+# Obal: https://www.zatrolene-hry.cz/galerie/10069/main_cz.large.webp?361ccaf8382315e2cfcf9cc4257cfb5f
+# Převedeno do JPEG; práva náleží držitelům práv.
+name: Táborák
+bgg: 295192
+zh: taborak-10069
+players: "2-6"
+playtime: "3-15"
+age: 6+
+weight: 1
+color: "#734634"
+language: cs
+description: |
+  **Táborák** je malá dovednostní hra, ve které z dřevěných polínek
+  a kostiček stavíte stále vyšší oheň. Karta určí, co a v jakém uspořádání
+  máte přidat, ale ke stavbě smíte používat pouze pinzetu.
+
+  Opatrně přenášíte a vyvažujete dílky na společné konstrukci. Některé
+  karty navíc vyžadují použití méně šikovné ruky. Jakmile při svém tahu
+  něco shodíte, vypadáváte ze hry. Vyhrává poslední hráč, který udrží
+  nervy i oheň pod kontrolou.
+
+  ## Příprava hry
+
+  Na kartu ohniště položte tři polínka podle obrysů. Zbytek polínek a kostičky ohně dejte do plechovky, připravte pinzetu a zamíchejte karty. Začíná ten, kdo jako poslední tábořil.
+
+  ## Průběh tahu
+
+  1. Otočte kartu a zjistěte, jaké dílky máte přidat. Při symbolu výměny rukou použijte nedominantní ruku.
+  2. Jeden dílek položte pinzetou rovnou na táborák. Více dílků nejprve pinzetou sestavte vedle ohniště a na táborák přeneste najednou. Nové dílky nepatří přímo na kartu ohniště.
+  3. Co spadne mimo ohniště ještě před umístěním, můžete zvednout a zkusit znovu. Pokud ale dílek upustíte na kartu ohniště nebo způsobíte pád některého dílku z táboráku, vypadáváte. Spadlé dílky vraťte do plechovky. Pinzetu předejte doleva.
+
+  ## Konec hry
+
+  Vyhrává poslední hráč ve hře. Pokud dojdou karty, polínka nebo kostičky dřív, všichni zbývající hráči sdílejí vítězství.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, REXhry)
+    url: https://www.rexhry.cz/storage/instructions/01KACACXSGR7MBR6Y36BHXGN1A.pdf
+  - type: video
+    title: Představení, vysvětlení hry a dojmy (CZ, Chodské doupě)
+    url: https://www.youtube.com/watch?v=QFo-kvzk4QA
+  - type: video
+    title: Ukázková partie (CZ, Planeta Her)
+    url: https://www.youtube.com/watch?v=jPJR8KV0B40
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.rexhry.cz/produkt/taborak

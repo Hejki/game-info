@@ -1,0 +1,44 @@
+# Codenames: Critical Role Adventures (2026), Vlaada Chvátil a Felix Podlesny.
+# České samostatné vydání MINDOK / CGE, nikoli rozšíření původních Krycích jmen.
+# BGG MCP ověřeno 2026-12-09: https://boardgamegeek.com/boardgame/465849
+# Parametry podle BGG a MINDOKu; 25 minut je délka jedné mise, nikoli kampaně.
+# Zatrolené hry uvádějí 15 minut; přednost má údaj konkrétního českého vydavatele.
+# Obtížnost z BGG 2.6667 zaokrouhlena na 2.67.
+# Popis ověřen proti českému PDF; bez odhalování obsahu kampaní.
+# Český videonávod nenalezen; oficiální anglický ověřen přes YouTube oEmbed.
+# Čelní český obal: https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2026/07/04095621/KJ-Critical-Role-titulka01.webp
+# Převedeno z WebP do JPEG; práva náleží držitelům práv.
+name: "Krycí jména: Dobrodružství Critical Role"
+bgg: 465849
+zh: kryci-jmena-critical-role-20242
+players: "2-4"
+playtime: "25"
+age: 10+
+weight: 2.67
+color: "#641C48"
+language: cs
+description: |
+  **Krycí jména: Dobrodružství Critical Role** spojují slovní dedukci
+  s kooperativní fantasy výpravou ve světě Exandrie. Jeden hráč je
+  Pánem jeskyně a pomocí jednoslovných nápověd s číslem navádí ostatní
+  ke správným slovům. Společně vedete družinu tří hrdinů, plníte mise
+  a snažíte se vyhnout nebezpečným omylům.
+
+  Hrdinové získávají zkušenosti, rozvíjejí své schopnosti a používají
+  předměty. Každá mise přidává vlastní cíle a zvláštní pravidla;
+  chyby mohou stát životy i zbývající čas. K úspěchu potřebujete
+  nejen dobré asociace, ale i spolupráci a vhodné využití schopností družiny.
+
+  Hra obsahuje tři kampaně a postup mezi jednotlivými sezeními si můžete
+  uložit. Jde o samostatnou hru, ke které nepotřebujete původní Krycí jména.
+  Uvedená herní doba se vztahuje k jedné misi.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, MINDOK)
+    url: https://d2nh83hfsroc1i.cloudfront.net/wp-content/uploads/2026/07/05125219/codenames-critical-role-adventures-rules-cz.pdf
+  - type: video
+    title: Oficiální videonávod (EN, Czech Games Edition)
+    url: https://www.youtube.com/watch?v=MoWs36Zet9U
+  - type: other
+    title: Stránka hry a soubory ke stažení (CGE)
+    url: https://www.czechgames.com/games/codenames-critical-role-adventures#downloads

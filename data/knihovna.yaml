@@ -1,0 +1,46 @@
+# Bookshelf (2026), Caezar Al-Jassar; český vydaný název Knihovna, REXhry.
+# Dříve ohlášeno jako Knihovnička; nejde o Moji knihovničku.
+# BGG MCP ověřeno 2026-11-21: https://boardgamegeek.com/boardgame/458571
+# Parametry a popis podle českého PDF; BGG uvádí 15-20 minut.
+# Český videonávod ani čelní český obal nebyly nalezeny; použit 3D obal vydavatele.
+# Obal: https://www.rexhry.cz/storage/media/32ac6caa-b3ad-4bb5-9515-cc5c1208b7a7.jpg
+# Oříznuto bílé okolí; práva náleží držitelům práv.
+name: Knihovna
+bgg: 458571
+zh: knihovna-21345
+players: "1-6"
+playtime: "15"
+age: 8+
+weight: 1.14
+color: "#633F3D"
+language: cs
+description: |
+  **Knihovna**, původně ohlášená jako **Knihovnička**, je kooperativní
+  dovednostní hra v plechové krabičce. Společně stavíte vratkou věž
+  z karet polic a různě velkých knih a nesmíte zapomenout na kočku.
+
+  Vybíráte jednu ze dvou karet, pokládáte novou polici a umisťujete
+  na ni předepsané knihy tak, aby držela rovnováhu. Nakonec přesunete
+  kočku o patro výš. Pokud knihovna vydrží až do osmé karty, společně
+  vyhráváte. Pravidla nabízejí také sólovou hru a úpravy obtížnosti.
+
+  ## Příprava hry
+
+  Vyberte stranu startovní police: lehká má tři křížky, těžká dva. Na křížky postavte červené knihy podle obrázku a na polici položte kočku. Ostatní karty polic zamíchejte.
+
+  ## Průběh tahu
+
+  1. Odkryjte dvě karty. Jednu dejte dospod balíčku, druhou přiložte na vrchol knihovny zarovnanou s předchozí kartou. Smíte ji otočit o 180°.
+  2. Vezměte knihy vyobrazené na přidané kartě. Spolu s dalším hráčem je položte současně tak, aby každý křížek zakrývala alespoň jedna kniha. Při sólové hře knihy nemusíte umisťovat současně.
+  3. Přesuňte kočku na novou nejvyšší polici. Může vyčnívat.
+
+  ## Konec hry
+
+  Společně vyhráváte, když knihovna vydrží stát s **osmi kartami včetně startovní**. Pokud se zřítí dřív, prohráli jste. Pro kratší výzvu stačí šest karet, pro těžší jich postavte deset.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, REXhry)
+    url: https://www.rexhry.cz/storage/instructions/01M6YA8GH81T7YS5ECWW0X3Q8P.pdf
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.rexhry.cz/produkt/knihovna

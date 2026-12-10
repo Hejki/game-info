@@ -1,0 +1,45 @@
+# Alice is Missing, Spenser Starke; české vydání REXhry.
+# BGG MCP ověřeno 2026-11-21: https://boardgamegeek.com/rpgitem/311654
+# Jde o RPG, nikoli boardgame: záměrně bez pole bgg, aby frontend nevytvořil chybný odkaz.
+# Obtížnost 1.9565 z MCP pro RPG položku; hráči a čas z českých pravidel/vydavatele.
+# Čas 120-180 zahrnuje přípravu; samotné tiché hraní trvá 90 minut.
+# Obal: https://www.zatrolene-hry.cz/galerie/21728/main_cz.large.webp?02341a4d12ef8099c6aed9f93e16dafd
+# Převedeno do JPEG; práva náleží držitelům práv.
+name: Hledá se Alice
+zh: hleda-se-alice-21728
+players: "3-5"
+playtime: "120-180"
+age: 16+
+weight: 1.96
+color: "#6C4D60"
+language: cs
+description: |
+  **Hledá se Alice** je tichá hra na hrdiny o zmizení středoškolačky
+  Alice. Hrajete její přátele a blízké a společně odkrýváte, co se stalo.
+  Po úvodní přípravě postav spolu během devadesátiminutového odpočtu
+  nemluvíte: komunikujete textovými zprávami na vlastních telefonech.
+
+  Karty postupně přinášejí nové stopy a podněty, které zapojujete
+  do společně vytvářeného příběhu. Nejde o klasickou soutěž o body
+  a hra nepotřebuje samostatného vypravěče. Na celé sezení včetně
+  přípravy a závěrečné debaty si vyhraďte dvě až tři hodiny.
+
+  **Upozornění:** Hra pracuje s citlivými tématy včetně zmizení,
+  násilí, smrti a zármutku. Před hraním si společně nastavte hranice
+  a používejte bezpečnostní nástroje popsané v pravidlech.
+links:
+  - type: other
+    title: RPGGeek – Alice is Missing
+    url: https://boardgamegeek.com/rpgitem/311654
+  - type: rules
+    title: Česká pravidla a bezpečnostní nástroje (PDF, REXhry)
+    url: https://www.rexhry.cz/storage/instructions/01KZY37WEJKFYPYRFZXG7GH8Y8.pdf
+  - type: video
+    title: Představení tiché hry na hrdiny (CZ, Planeta Her)
+    url: https://www.youtube.com/watch?v=Y6qcb8QKADg
+  - type: video
+    title: Oficiální 90minutový časovač se soundtrackem (Hunters Entertainment)
+    url: https://www.youtube.com/watch?v=ysOOFIOAy7A
+  - type: other
+    title: Stránka českého vydavatele a materiály k vytištění
+    url: https://www.rexhry.cz/produkt/hleda-se-alice

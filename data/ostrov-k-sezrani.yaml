@@ -1,0 +1,50 @@
+# Food Chain Island (2020), Scott Almes; české vydání TLAMA games.
+# BGG MCP ověřeno 2026-11-21: https://boardgamegeek.com/boardgame/309110
+# České PDF obsahově ověřeno: vítězství při 3 nebo méně zbývajících zvířatech,
+# jediná zbývající karta znamená nejlepší výsledek.
+# Obal: https://www.zatrolene-hry.cz/galerie/14262/main_cz.large.webp?c5ec4bbc42b1a92f5b62b04165b0d6a8
+# Převedeno do JPEG; práva náleží držitelům práv.
+name: Ostrov k sežrání
+bgg: 309110
+zh: ostrov-k-sezrani-14262
+players: "1"
+playtime: "15"
+age: 8+
+weight: 1.29
+color: "#356052"
+language: cs
+description: |
+  **Ostrov k sežrání** je sólový karetní hlavolam o potravním řetězci.
+  Šestnáct zvířat rozmístíte do mřížky a snažíte se naplánovat jejich
+  hostinu tak, aby na ostrově zůstalo co nejméně přeživších.
+
+  V každém tahu přesunete zvíře na sousední kořist, která má hodnotu
+  o jednu až tři nižší, a vyhodnotíte zvláštní schopnost predátora.
+  Zvířata vytvářejí hromádky a mění možnosti dalších tahů. Pomoci mohou
+  i dvě mořská zvířata. Tři nebo méně zbývajících zvířat znamenají
+  vítězství; jediný přeživší je nejlepším výsledkem.
+
+  ## Příprava hry
+
+  Vyložte žraloka a velrybu stranou. Z ostatních šestnácti zvířat sestavte náhodnou odkrytou mřížku **4 × 4**.
+
+  ## Průběh tahu
+
+  Přesuňte predátora na vodorovně nebo svisle sousedící kořist, která má hodnotu o **1 až 3 nižší**. Predátor leží navrch a celá vzniklá hromádka se dál pohybuje jako jedno zvíře s hodnotou horní karty. Poté musíte vyhodnotit jeho schopnost; bez toho tah nesmíte udělat. Žraloka a velrybu můžete odhodit pro jejich jednorázové schopnosti kdykoli během tahu.
+
+  ## Konec hry
+
+  Když už nemůžete provést žádný platný tah, sečtěte zvířata na mapě (každá hromádka je jedno). Se **třemi nebo méně** vyhráváte; jediná hromádka je nejlepší výsledek.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, TLAMA games)
+    url: https://www.tlamagames.com/user/documents/upload/pravidla/ostrov-k-sezrani-cz.pdf
+  - type: video
+    title: Představení hry (CZ, TLAMA games)
+    url: https://www.youtube.com/watch?v=UR8yLV_JWv8
+  - type: video
+    title: Ukázková partie (CZ, TLAMA games)
+    url: https://www.youtube.com/watch?v=qbknpIRSIyc
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.tlamagames.com/deskove-hry/ostrov-k-sezrani/

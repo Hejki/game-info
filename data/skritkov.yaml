@@ -1,0 +1,51 @@
+# Minikin City (2026), Simone Luciani a Matthieu Verdier; TLAMA games.
+# BGG MCP ověřeno 2026-11-21: https://boardgamegeek.com/boardgame/458770
+# České PDF obsahově ověřeno, parametry podle českého vydavatele.
+# Obal: https://www.zatrolene-hry.cz/galerie/20622/main_cz.large.webp?0ba6843241c4e1c18e7e90b89ea797f3
+# Převedeno do JPEG; práva náleží držitelům práv.
+name: Skřítkov
+bgg: 458770
+zh: skritkov-20622
+players: "2-5"
+playtime: "30"
+age: 10+
+weight: 1.76
+color: "#50643A"
+language: cs
+description: |
+  **Skřítkov** je karetní hra o budování městečka pro drobné obyvatele.
+  Každá karta přináší možnosti během hry i závěrečné bodování, ale její
+  bodovací efekt využijete jen tehdy, když ji plně obsadíte skřítky.
+
+  V osmi kolech zahráváte karty, jejichž barva a hodnota určují pořadí
+  pro získávání odměn. Rozhodujete se mezi silnou kartou pro aktuální
+  kolo a budovou, která zapadne do vašeho města. Odměny vám pomáhají
+  získávat obyvatele a další výhody. O vítězi rozhodnou především
+  kombinace symbolů a efekty plně obydlených karet.
+
+  ## Příprava hry
+
+  Nachystejte řadu osmi karet odměn, destičku konce hry a balíček města. Každý dostane počáteční karty a vlastní skřítky.
+
+  ## Průběh kola
+
+  1. Odkryjte o jednu městskou kartu víc, než je hráčů.
+  2. Každý v pořadí vyloží jednu kartu z ruky a případně vyhodnotí okamžitý efekt. Barva aktuální odměny určuje preferovanou barvu; zahrané barvy a hodnoty pak určí pořadí odměn a výběru nových karet.
+  3. V tomto pořadí vyhodnoťte odměny kola a vezměte si nové karty z nabídky. Skřítky získané z odměn využívejte k obsazování vyložených karet.
+
+  ## Konec hry a bodování
+
+  Po osmi kolech určete ještě konečné pořadí podle součtu hodnot karet v ruce v barvě závěrečné destičky. Započítejte odměny, kokardy a efekty **zcela obsazených** městských karet. Vyhrává nejvyšší skóre; při shodě rozhodne počet nepoužitých skřítků.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, TLAMA games)
+    url: https://www.tlamagames.com/user/documents/upload/pravidla/skritkov-cz-web.pdf
+  - type: video
+    title: Představení hry (CZ, TLAMA games)
+    url: https://www.youtube.com/watch?v=6LrkrHlprC8
+  - type: video
+    title: Ukázková partie (CZ, TLAMA games)
+    url: https://www.youtube.com/watch?v=HpGL_OBqRDY
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.tlamagames.com/deskove-hry/skritkov/

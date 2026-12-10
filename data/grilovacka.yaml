@@ -1,0 +1,45 @@
+# Barbecubes (2025), Brett J. Gilbert a Rob Sparks; české vydání REXhry.
+# BGG MCP ověřeno 2026-11-21: https://boardgamegeek.com/boardgame/393114
+# Parametry podle BGG a českého obalu; české PDF obsahově ověřeno.
+# Český videonávod ani čelní český obal nebyly nalezeny; použit 3D obal vydavatele.
+# Obal: https://www.rexhry.cz/storage/media/723bee8c-dfd6-49aa-9391-1bf6580a2d9d.jpg
+# Oříznuto bílé okolí; práva náleží držitelům práv.
+name: Grilovačka
+bgg: 393114
+zh: grilovacka-18508
+players: "2-6"
+playtime: "3-15"
+age: 8+
+weight: 1.03
+color: "#754334"
+language: cs
+description: |
+  **Grilovačka** je dovednostní hra, ve které pomocí kleští přikládáte
+  jídlo na rošt. Karta v každém tahu určí druh sousta a počet příček,
+  kterých se musí dotýkat. Někdy musíte použít i svou méně šikovnou ruku.
+
+  Snažíte se najít bezpečné místo mezi ostatními kousky a nic neshodit
+  ani nenechat propadnout roštem. Za chybu si ponecháte kartu a druhá
+  taková karta vás vyřadí. Vyhrává poslední zbývající hráč; pokud dojdou
+  karty dříve, zbývající hráči se o vítězství podělí.
+
+  ## Příprava hry
+
+  Vysypte jídlo do víka plechovky. Na otevřený spodek položte vedle sebe obě části roštu, připravte kleště a zamíchejte karty grilování. Začíná ten, kdo byl naposledy na grilovačce.
+
+  ## Průběh tahu
+
+  1. Otočte kartu. Určuje druh jídla a počet příček, kterých se musí dotýkat. Při symbolu výměny rukou držte kleště v nedominantní ruce.
+  2. Kleštěmi položte jídlo na rošt. Smíte postrčit už položené kousky. Pokud vám nový kousek vyklouzne mimo krabičku ještě před položením, můžete ho zvednout a zkusit to znovu.
+  3. Pokud vám kousek propadne do krabičky nebo shodíte už položené jídlo, vezměte si otočenou kartu jako postih. Pak předejte kleště doleva.
+
+  ## Konec hry
+
+  Po druhém postihu vypadáváte. Vyhrává poslední zbývající hráč; pokud dřív dojdou karty, zbývající hráči vyhrávají společně.
+links:
+  - type: rules
+    title: Česká pravidla (PDF, REXhry)
+    url: https://www.rexhry.cz/storage/instructions/01KZNZP33Q29F1PAA97TR9Q16D.pdf
+  - type: other
+    title: Stránka českého vydavatele
+    url: https://www.rexhry.cz/produkt/grilovacka
